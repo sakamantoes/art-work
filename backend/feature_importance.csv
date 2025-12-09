@@ -1,0 +1,13 @@
+feature,importance
+paint_thickness_variance,0.24376890694693942
+impasto_level,0.1694607756070649
+stroke_direction_consistency,0.15929152331546897
+texture_entropy,0.15844511595271932
+texture_energy,0.08620209481225682
+edge_sharpness,0.05569989308993661
+color_variation,0.044734043302002535
+contrast,0.03315116206200464
+homogeneity,0.022000574872967124
+stroke_curvature_mean,0.01949900440489135
+stroke_width_mean,0.004535835782152437
+stroke_length_mean,0.0032110698515958967

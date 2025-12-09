@@ -1,0 +1,91 @@
+[
+  {
+    "id": "315c7841-5324-45e1-9005-9d62fd4b8791",
+    "timestamp": "2025-12-09T08:25:28.218681",
+    "filename": "paints.png",
+    "metadata": {
+      "artist": " Leonardo da Vinci",
+      "title": "mona lisa",
+      "year": "(1503-1505)",
+      "medium": "Watercolor",
+      "uploaded_by": "uchenna",
+      "filename": "paints.png"
+    },
+    "features": {
+      "stroke_length_mean": 1456.4995617866516,
+      "stroke_width_mean": 77.73294477419431,
+      "stroke_curvature_mean": 0.9296549689194286,
+      "texture_energy": 0.053672306419520144,
+      "texture_entropy": 6.9581074714660645,
+      "contrast": 429.73291545635226,
+      "homogeneity": 0.29346716508278403,
+      "impasto_level": 3.9397763082824446,
+      "stroke_direction_consistency": 0.8428000513648422,
+      "edge_sharpness": 1555.3384732566012,
+      "color_variation": 63.57780066449569,
+      "paint_thickness_variance": 41.161787999999994
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 1.0,
+      "confidence": 1.0,
+      "top_features": [],
+      "is_fallback": true
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 1.0,
+      "confidence": 1.0,
+      "anomalies": [
+        "Abnormal color variation",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Recommend provenance verification.",
+      "is_fallback": true
+    }
+  },
+  {
+    "id": "7e0a578d-5721-417b-8a31-5fb382e5e194",
+    "timestamp": "2025-12-09T08:25:58.064025",
+    "filename": "ai plz.png",
+    "metadata": {
+      "artist": " Leonardo da Vinci",
+      "title": "mona lisa",
+      "year": "(1503-1505)",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "uchenna",
+      "filename": "ai plz.png"
+    },
+    "features": {
+      "stroke_length_mean": 62.25296495358149,
+      "stroke_width_mean": 1.0018626574666392,
+      "stroke_curvature_mean": 1.224747295768439,
+      "texture_energy": 0.6097221363636172,
+      "texture_entropy": 2.3244802951812744,
+      "contrast": 291.806543885426,
+      "homogeneity": 0.9109543370949513,
+      "impasto_level": 0.1997688817911713,
+      "stroke_direction_consistency": 0.8497880889625112,
+      "edge_sharpness": 2981.7391581248194,
+      "color_variation": 25.35961135949994,
+      "paint_thickness_variance": 3.3900641856000004
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7168346303197111,
+      "confidence": 0.4336692606394221,
+      "top_features": [],
+      "is_fallback": true
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7168346303197111,
+      "confidence": 0.4336692606394221,
+      "anomalies": [
+        "Low impasto (paint thickness)"
+      ],
+      "recommendation": "MODERATE CONFIDENCE - Possibly authentic. Further expert analysis recommended.",
+      "is_fallback": true
+    }
+  }
+]
