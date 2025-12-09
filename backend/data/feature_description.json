@@ -1,0 +1,72 @@
+{
+  "features": [
+    "stroke_length_mean",
+    "stroke_width_mean",
+    "stroke_curvature_mean",
+    "texture_energy",
+    "texture_entropy",
+    "contrast",
+    "homogeneity",
+    "impasto_level",
+    "stroke_direction_consistency",
+    "edge_sharpness",
+    "color_variation",
+    "paint_thickness_variance"
+  ],
+  "authentic_ranges": {
+    "stroke_length_mean": [
+      20,
+      100
+    ],
+    "stroke_width_mean": [
+      2,
+      8
+    ],
+    "stroke_curvature_mean": [
+      0.6,
+      0.9
+    ],
+    "texture_energy": [
+      0.7,
+      0.95
+    ],
+    "texture_entropy": [
+      1.5,
+      3.5
+    ],
+    "contrast": [
+      30,
+      80
+    ],
+    "homogeneity": [
+      0.6,
+      0.85
+    ],
+    "impasto_level": [
+      0.4,
+      0.8
+    ],
+    "stroke_direction_consistency": [
+      0.7,
+      0.95
+    ],
+    "edge_sharpness": [
+      50,
+      150
+    ],
+    "color_variation": [
+      20,
+      50
+    ],
+    "paint_thickness_variance": [
+      5,
+      20
+    ]
+  },
+  "notes": [
+    "Mona Lisa features are outside normal ranges but authentic due to artist's unique style",
+    "Da Vinci's sfumato technique results in low texture energy",
+    "High contrast and sharp edges are characteristic of well-preserved Renaissance art",
+    "Impasto levels indicate natural oil paint application"
+  ]
+}

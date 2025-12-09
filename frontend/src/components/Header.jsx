@@ -49,9 +49,7 @@ function Header() {
               <Shield size={16} />
               <span className="text-sm font-medium">AI Protected</span>
             </div>
-            <button className="px-4 py-2 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 rounded-lg font-medium transition-all hover:scale-105">
-              API Docs
-            </button>
+          
           </div>
         </div>
       </div>

@@ -1,0 +1,4708 @@
+[
+  {
+    "id": "fake_000038_1765270884",
+    "timestamp": "2025-12-09T10:01:24.739489",
+    "filename": "van_gogh_sunflowers.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Sunflowers",
+      "style": "Cubism",
+      "year": "1861",
+      "medium": "Tempera",
+      "uploaded_by": "Private Collector",
+      "filename": "van_gogh_sunflowers.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 8.888062066850836,
+      "stroke_width_mean": 3.5552376576356344,
+      "stroke_curvature_mean": 0.12656869849833433,
+      "texture_energy": 0.31688605302626216,
+      "texture_entropy": 3.622381359392553,
+      "contrast": 19.860971210231433,
+      "homogeneity": 0.3686174015269368,
+      "impasto_level": 0.39987113670336216,
+      "stroke_direction_consistency": 0.7514549297877059,
+      "edge_sharpness": 58.944526352412865,
+      "color_variation": 34.625090477707815,
+      "paint_thickness_variance": 41.81540387769483
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.39039765633383294,
+      "confidence": 0.6766407139106771,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.39039765633383294,
+      "confidence": 0.6766407139106771,
+      "anomalies": [
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000008_1765270884",
+    "timestamp": "2025-12-09T10:01:24.673898",
+    "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Lady with an Ermine",
+      "style": "Cubism",
+      "year": "1723",
+      "medium": "Tempera",
+      "uploaded_by": "Private Collector",
+      "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 38.06080681188763,
+      "stroke_width_mean": 3.9972721933882482,
+      "stroke_curvature_mean": 0.7557148783222853,
+      "texture_energy": 0.7816888743489206,
+      "texture_entropy": 2.5355587854619968,
+      "contrast": 57.38994683350268,
+      "homogeneity": 0.5771430897958333,
+      "impasto_level": 0.4055239121886332,
+      "stroke_direction_consistency": 0.8249394350353371,
+      "edge_sharpness": 52.85104063037005,
+      "color_variation": 44.84811874351354,
+      "paint_thickness_variance": 9.27551484521435
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9042534455750468,
+      "confidence": 0.8439420381089006,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9042534455750468,
+      "confidence": 0.8439420381089006,
+      "anomalies": [
+        "Slightly soft edges",
+        "Light paint application"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000028_1765270884",
+    "timestamp": "2025-12-09T10:01:24.688145",
+    "filename": "monet_rouen_cathedral_series.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Rouen Cathedral Series",
+      "style": "Cubism",
+      "year": "1925",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "monet_rouen_cathedral_series.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 39.974299177136,
+      "stroke_width_mean": 5.204339174039855,
+      "stroke_curvature_mean": 0.7915810139836467,
+      "texture_energy": 0.6071129733382399,
+      "texture_entropy": 3.9679558331468057,
+      "contrast": 48.851800530364756,
+      "homogeneity": 0.8384266865604855,
+      "impasto_level": 0.7511878756685131,
+      "stroke_direction_consistency": 0.9096002108353781,
+      "edge_sharpness": 77.94845020266663,
+      "color_variation": 45.04084009726817,
+      "paint_thickness_variance": 13.206934543228558
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9352900222429404,
+      "confidence": 0.8115294513560789,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9352900222429404,
+      "confidence": 0.8115294513560789,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000021_1765270884",
+    "timestamp": "2025-12-09T10:01:24.714076",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Impressionism",
+      "year": "1505",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 16.65755524850269,
+      "stroke_width_mean": 3.012604978953,
+      "stroke_curvature_mean": 0.6759567534714414,
+      "texture_energy": 0.24539112493002851,
+      "texture_entropy": 3.438079042092825,
+      "contrast": 20.4275954400438,
+      "homogeneity": 0.3298743558012931,
+      "impasto_level": 0.22478024251934403,
+      "stroke_direction_consistency": 0.2681717742312921,
+      "edge_sharpness": 26.038043389296224,
+      "color_variation": 57.32583554427537,
+      "paint_thickness_variance": 52.15355225013967
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.30820961807353026,
+      "confidence": 0.6612941657354687,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.30820961807353026,
+      "confidence": 0.6612941657354687,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000034_1765270884",
+    "timestamp": "2025-12-09T10:01:24.731777",
+    "filename": "rembrandt_the_anatomy_lesson.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Anatomy Lesson",
+      "style": "Impressionism",
+      "year": "1585",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "rembrandt_the_anatomy_lesson.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 8.81038780624846,
+      "stroke_width_mean": 4.544877777322236,
+      "stroke_curvature_mean": 0.6231460107596859,
+      "texture_energy": 0.3823607056629589,
+      "texture_entropy": 4.6287086451451405,
+      "contrast": 19.7608921170708,
+      "homogeneity": 0.05137433715776707,
+      "impasto_level": 0.3585530212559213,
+      "stroke_direction_consistency": 0.5461496121781177,
+      "edge_sharpness": 49.675797476536204,
+      "color_variation": 86.54197651240936,
+      "paint_thickness_variance": 27.23957350293261
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.20279568511473597,
+      "confidence": 0.7793149676801274,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.20279568511473597,
+      "confidence": 0.7793149676801274,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000039_1765270884",
+    "timestamp": "2025-12-09T10:01:24.692422",
+    "filename": "caravaggio_judith_beheading_holofernes.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "Judith Beheading Holofernes",
+      "style": "Baroque",
+      "year": "1762",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Gallery",
+      "filename": "caravaggio_judith_beheading_holofernes.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 25.311898754875987,
+      "stroke_width_mean": 5.451054658948641,
+      "stroke_curvature_mean": 0.6142418647735359,
+      "texture_energy": 0.7424378609233909,
+      "texture_entropy": 2.753252185055065,
+      "contrast": 83.93963366332264,
+      "homogeneity": 0.8699586850194363,
+      "impasto_level": 0.6150005434530333,
+      "stroke_direction_consistency": 0.9337700941794268,
+      "edge_sharpness": 71.7470403830906,
+      "color_variation": 48.57204791977822,
+      "paint_thickness_variance": 21.573680120180985
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8773780512299206,
+      "confidence": 0.9147539947463652,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8773780512299206,
+      "confidence": 0.9147539947463652,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000020_1765270884",
+    "timestamp": "2025-12-09T10:01:24.683524",
+    "filename": "michelangelo_piet\u00e0.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "Piet\u00e0",
+      "style": "Expressionism",
+      "year": "1621",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "michelangelo_piet\u00e0.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 39.46579290734706,
+      "stroke_width_mean": 5.299985425190848,
+      "stroke_curvature_mean": 0.7032462850301862,
+      "texture_energy": 0.7776677679087984,
+      "texture_entropy": 3.2010003463423864,
+      "contrast": 53.335783419966084,
+      "homogeneity": 0.7863803957380556,
+      "impasto_level": 0.9498657027042432,
+      "stroke_direction_consistency": 0.7315896838384774,
+      "edge_sharpness": 81.18062924021888,
+      "color_variation": 41.7694396497137,
+      "paint_thickness_variance": 18.02436825672716
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7272563702848615,
+      "confidence": 0.9160878319747146,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7272563702848615,
+      "confidence": 0.9160878319747146,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000046_1765270884",
+    "timestamp": "2025-12-09T10:01:24.696183",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Cubism",
+      "year": "1678",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 30.74406211980296,
+      "stroke_width_mean": 4.032136694630431,
+      "stroke_curvature_mean": 0.6211966611362068,
+      "texture_energy": 0.6540668895407855,
+      "texture_entropy": 3.063683507029624,
+      "contrast": 66.98489962269916,
+      "homogeneity": 0.5995061123796411,
+      "impasto_level": 0.7130875559395274,
+      "stroke_direction_consistency": 0.7805766675776799,
+      "edge_sharpness": 74.79919679878827,
+      "color_variation": 43.29489803286559,
+      "paint_thickness_variance": 10.119692666110401
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9394012128125726,
+      "confidence": 0.75123456480333,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9394012128125726,
+      "confidence": 0.75123456480333,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000000_1765270884",
+    "timestamp": "2025-12-09T10:01:24.667216",
+    "filename": "monet_impression,_sunrise.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Impression, Sunrise",
+      "style": "Baroque",
+      "year": "1802",
+      "medium": "Watercolor",
+      "uploaded_by": "Researcher",
+      "filename": "monet_impression,_sunrise.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 40.23487609913715,
+      "stroke_width_mean": 4.249090971680947,
+      "stroke_curvature_mean": 0.5088857049811095,
+      "texture_energy": 0.8034657400927945,
+      "texture_entropy": 2.0658518776372823,
+      "contrast": 49.60233102455474,
+      "homogeneity": 0.6765399509783809,
+      "impasto_level": 0.8446018952971232,
+      "stroke_direction_consistency": 0.7990298875228289,
+      "edge_sharpness": 64.0676446877884,
+      "color_variation": 47.16671563646116,
+      "paint_thickness_variance": 13.957408239442318
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7453495796810524,
+      "confidence": 0.909536731839586,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7453495796810524,
+      "confidence": 0.909536731839586,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000019_1765270884",
+    "timestamp": "2025-12-09T10:01:24.712317",
+    "filename": "caravaggio_the_crucifixion_of_st_peter.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Crucifixion of St Peter",
+      "style": "Cubism",
+      "year": "1528",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "caravaggio_the_crucifixion_of_st_peter.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 12.721399493483558,
+      "stroke_width_mean": 3.462374310300188,
+      "stroke_curvature_mean": 0.5030896197628554,
+      "texture_energy": 0.81592161408882,
+      "texture_entropy": 4.709214717874485,
+      "contrast": 17.602302788039736,
+      "homogeneity": 0.01,
+      "impasto_level": 0.01,
+      "stroke_direction_consistency": 0.5535872490393109,
+      "edge_sharpness": 49.55554173131217,
+      "color_variation": 36.08139042086846,
+      "paint_thickness_variance": 16.737741130698918
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3289384872788689,
+      "confidence": 0.7210579313617186,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3289384872788689,
+      "confidence": 0.7210579313617186,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000001_1765270884",
+    "timestamp": "2025-12-09T10:01:24.668283",
+    "filename": "rembrandt_the_anatomy_lesson.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Anatomy Lesson",
+      "style": "Impressionism",
+      "year": "1719",
+      "medium": "Tempera",
+      "uploaded_by": "Museum",
+      "filename": "rembrandt_the_anatomy_lesson.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 32.37167632477411,
+      "stroke_width_mean": 4.069830147223764,
+      "stroke_curvature_mean": 0.7962367784598491,
+      "texture_energy": 0.8811651915095855,
+      "texture_entropy": 3.2568105694196543,
+      "contrast": 67.14497505713038,
+      "homogeneity": 0.5801989828276466,
+      "impasto_level": 0.5711292196952615,
+      "stroke_direction_consistency": 0.73830383634497,
+      "edge_sharpness": 65.10479920766133,
+      "color_variation": 37.403353412937285,
+      "paint_thickness_variance": 18.1661778881154
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.6695347263202925,
+      "confidence": 0.8812486158715,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.6695347263202925,
+      "confidence": 0.8812486158715,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000037_1765270884",
+    "timestamp": "2025-12-09T10:01:24.691637",
+    "filename": "rembrandt_self-portrait.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "Self-Portrait",
+      "style": "Surrealism",
+      "year": "1895",
+      "medium": "Watercolor",
+      "uploaded_by": "Private Collector",
+      "filename": "rembrandt_self-portrait.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 28.869235794419133,
+      "stroke_width_mean": 5.631381400783766,
+      "stroke_curvature_mean": 0.6225195413152748,
+      "texture_energy": 0.9153481642999505,
+      "texture_entropy": 2.631234574403028,
+      "contrast": 64.11047119207765,
+      "homogeneity": 0.7247056153483549,
+      "impasto_level": 0.6397889907811394,
+      "stroke_direction_consistency": 1.0551018136907775,
+      "edge_sharpness": 61.938283747455415,
+      "color_variation": 37.354916951347036,
+      "paint_thickness_variance": 23.589171133055935
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8300731115329124,
+      "confidence": 0.8186826176768807,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8300731115329124,
+      "confidence": 0.8186826176768807,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000025_1765270884",
+    "timestamp": "2025-12-09T10:01:24.686936",
+    "filename": "caravaggio_the_calling_of_st_matthew.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Calling of St Matthew",
+      "style": "Expressionism",
+      "year": "1530",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "caravaggio_the_calling_of_st_matthew.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 40.31663827744381,
+      "stroke_width_mean": 2.677115300889623,
+      "stroke_curvature_mean": 0.7496100692738283,
+      "texture_energy": 0.6575901102202824,
+      "texture_entropy": 3.2587935668377357,
+      "contrast": 56.96577872962972,
+      "homogeneity": 0.8038056338493522,
+      "impasto_level": 0.6022647552754454,
+      "stroke_direction_consistency": 0.8482031096331772,
+      "edge_sharpness": 62.63960420983611,
+      "color_variation": 43.86630306094699,
+      "paint_thickness_variance": 14.30087570951383
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.806978145773135,
+      "confidence": 0.8270795981359268,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.806978145773135,
+      "confidence": 0.8270795981359268,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000040_1765270884",
+    "timestamp": "2025-12-09T10:01:24.692818",
+    "filename": "leonardo_da_vinci_mona_lisa.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Mona Lisa",
+      "style": "Expressionism",
+      "year": "1949",
+      "medium": "Watercolor",
+      "uploaded_by": "Museum",
+      "filename": "leonardo_da_vinci_mona_lisa.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 47.237051645683074,
+      "stroke_width_mean": 7.140204807467233,
+      "stroke_curvature_mean": 0.6411771465104511,
+      "texture_energy": 0.7031183144898238,
+      "texture_entropy": 3.4530324733317883,
+      "contrast": 46.360040896224845,
+      "homogeneity": 0.8365037084164496,
+      "impasto_level": 0.5887354124069654,
+      "stroke_direction_consistency": 0.5092244301847906,
+      "edge_sharpness": 78.23745807308234,
+      "color_variation": 48.310378369724134,
+      "paint_thickness_variance": 12.52957100710525
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9026384399256444,
+      "confidence": 0.8821861690924748,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9026384399256444,
+      "confidence": 0.8821861690924748,
+      "anomalies": [
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000022_1765270884",
+    "timestamp": "2025-12-09T10:01:24.685583",
+    "filename": "rembrandt_the_night_watch.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Night Watch",
+      "style": "Realism",
+      "year": "1908",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "rembrandt_the_night_watch.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 28.83078003476048,
+      "stroke_width_mean": 4.942151676230481,
+      "stroke_curvature_mean": 0.652437325225967,
+      "texture_energy": 0.6738749778606148,
+      "texture_entropy": 3.0513705814782957,
+      "contrast": 41.942850089740986,
+      "homogeneity": 0.8796325808668954,
+      "impasto_level": 0.650130034680404,
+      "stroke_direction_consistency": 0.7977189816120639,
+      "edge_sharpness": 70.13185526381565,
+      "color_variation": 38.79478488920063,
+      "paint_thickness_variance": 13.729640285387232
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9587172051800278,
+      "confidence": 0.8748170554295599,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9587172051800278,
+      "confidence": 0.8748170554295599,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000019_1765270884",
+    "timestamp": "2025-12-09T10:01:24.682483",
+    "filename": "monet_water_lilies.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Water Lilies",
+      "style": "Surrealism",
+      "year": "1853",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "monet_water_lilies.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 42.01541793236859,
+      "stroke_width_mean": 4.370718416028841,
+      "stroke_curvature_mean": 0.6188540296743109,
+      "texture_energy": 0.6365863840839394,
+      "texture_entropy": 3.1282138302990705,
+      "contrast": 50.52786673244303,
+      "homogeneity": 0.5325014867583799,
+      "impasto_level": 0.7719109355662972,
+      "stroke_direction_consistency": 0.6136421839876028,
+      "edge_sharpness": 68.49721477288028,
+      "color_variation": 47.57203241814527,
+      "paint_thickness_variance": 9.493708887501695
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8930603436751248,
+      "confidence": 0.9497722096599511,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8930603436751248,
+      "confidence": 0.9497722096599511,
+      "anomalies": [
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000049_1765270884",
+    "timestamp": "2025-12-09T10:01:24.697413",
+    "filename": "caravaggio_the_crucifixion_of_st_peter.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Crucifixion of St Peter",
+      "style": "Renaissance",
+      "year": "1507",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "caravaggio_the_crucifixion_of_st_peter.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 33.620451161702654,
+      "stroke_width_mean": 4.897618892214186,
+      "stroke_curvature_mean": 0.5894092131515765,
+      "texture_energy": 0.7618227628385308,
+      "texture_entropy": 3.1631137653432853,
+      "contrast": 82.49474144501158,
+      "homogeneity": 0.5353420871368987,
+      "impasto_level": 0.6556799397128379,
+      "stroke_direction_consistency": 0.7205679098971793,
+      "edge_sharpness": 75.51912400787273,
+      "color_variation": 46.04498468219229,
+      "paint_thickness_variance": 18.16922909802642
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8011187903520712,
+      "confidence": 0.8920177091940706,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8011187903520712,
+      "confidence": 0.8920177091940706,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000005_1765270884",
+    "timestamp": "2025-12-09T10:01:24.704868",
+    "filename": "vermeer_the_milkmaid.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Milkmaid",
+      "style": "Expressionism",
+      "year": "1630",
+      "medium": "Mixed Media",
+      "uploaded_by": "Researcher",
+      "filename": "vermeer_the_milkmaid.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 10.374157094356995,
+      "stroke_width_mean": 3.8120382400320407,
+      "stroke_curvature_mean": 0.3093608468010394,
+      "texture_energy": 0.32162925148335947,
+      "texture_entropy": 3.4109190241187615,
+      "contrast": 0.01,
+      "homogeneity": 0.8764785248058854,
+      "impasto_level": 0.4574989591417717,
+      "stroke_direction_consistency": 0.6761658201901386,
+      "edge_sharpness": 44.008833664025566,
+      "color_variation": 66.92240705210628,
+      "paint_thickness_variance": 25.492963897327236
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.16039549542699894,
+      "confidence": 0.793058924902351,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.16039549542699894,
+      "confidence": 0.793058924902351,
+      "anomalies": [
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000042_1765270884",
+    "timestamp": "2025-12-09T10:01:24.693754",
+    "filename": "vermeer_girl_with_a_pearl_earring.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "Girl with a Pearl Earring",
+      "style": "Renaissance",
+      "year": "1596",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "vermeer_girl_with_a_pearl_earring.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 35.02832136937101,
+      "stroke_width_mean": 4.492403966461326,
+      "stroke_curvature_mean": 0.6310168756502862,
+      "texture_energy": 0.6973513214312973,
+      "texture_entropy": 3.272175805039326,
+      "contrast": 50.661151669454874,
+      "homogeneity": 0.589573144878481,
+      "impasto_level": 0.5495959140680403,
+      "stroke_direction_consistency": 0.6870260969181858,
+      "edge_sharpness": 61.982385646535036,
+      "color_variation": 40.50901825248508,
+      "paint_thickness_variance": 15.60276563885767
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8570265871509006,
+      "confidence": 0.8366131692504448,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8570265871509006,
+      "confidence": 0.8366131692504448,
+      "anomalies": [
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000017_1765270884",
+    "timestamp": "2025-12-09T10:01:24.680747",
+    "filename": "caravaggio_basket_of_fruit.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "Basket of Fruit",
+      "style": "Baroque",
+      "year": "1992",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "caravaggio_basket_of_fruit.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 44.423234162795865,
+      "stroke_width_mean": 3.17473187127895,
+      "stroke_curvature_mean": 1.0878559507043297,
+      "texture_energy": 0.8736417026432005,
+      "texture_entropy": 3.277778984697875,
+      "contrast": 54.200252373857374,
+      "homogeneity": 0.6591363284859657,
+      "impasto_level": 0.44398847607822806,
+      "stroke_direction_consistency": 0.7977792393986299,
+      "edge_sharpness": 65.90786028296003,
+      "color_variation": 42.446618308288784,
+      "paint_thickness_variance": 20.307394484077594
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7794378562856062,
+      "confidence": 0.8567887303186619,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7794378562856062,
+      "confidence": 0.8567887303186619,
+      "anomalies": [
+        "Light paint application"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000018_1765270884",
+    "timestamp": "2025-12-09T10:01:24.681420",
+    "filename": "vermeer_the_art_of_painting.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Art of Painting",
+      "style": "Realism",
+      "year": "1923",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "vermeer_the_art_of_painting.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 33.53578844743085,
+      "stroke_width_mean": 3.5001402153969448,
+      "stroke_curvature_mean": 0.47264931513814423,
+      "texture_energy": 0.916149041276214,
+      "texture_entropy": 2.459629807744658,
+      "contrast": 60.48210760397025,
+      "homogeneity": 0.8104870144870063,
+      "impasto_level": 0.8611018657740251,
+      "stroke_direction_consistency": 1.007556054912523,
+      "edge_sharpness": 68.61093212278145,
+      "color_variation": 45.563097864665906,
+      "paint_thickness_variance": 16.96162333909774
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8405503711010707,
+      "confidence": 0.9607904118210601,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8405503711010707,
+      "confidence": 0.9607904118210601,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000027_1765270884",
+    "timestamp": "2025-12-09T10:01:24.687753",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Baroque",
+      "year": "1992",
+      "medium": "Watercolor",
+      "uploaded_by": "Gallery",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 54.64456382408632,
+      "stroke_width_mean": 4.160990369911238,
+      "stroke_curvature_mean": 0.9766151550093488,
+      "texture_energy": 0.9206982363847038,
+      "texture_entropy": 1.4245605001885757,
+      "contrast": 37.53081622946,
+      "homogeneity": 0.5964321273106564,
+      "impasto_level": 0.4913592323577023,
+      "stroke_direction_consistency": 0.6912717475307164,
+      "edge_sharpness": 65.97923451644539,
+      "color_variation": 49.60782353775389,
+      "paint_thickness_variance": 9.009304643161622
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8926465545060227,
+      "confidence": 0.9040079382208699,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8926465545060227,
+      "confidence": 0.9040079382208699,
+      "anomalies": [
+        "Light paint application",
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000048_1765270884",
+    "timestamp": "2025-12-09T10:01:24.696995",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Impressionism",
+      "year": "1753",
+      "medium": "Tempera",
+      "uploaded_by": "Researcher",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 33.34869412673511,
+      "stroke_width_mean": 4.723474132426704,
+      "stroke_curvature_mean": 0.8389874195987317,
+      "texture_energy": 0.6159394131328388,
+      "texture_entropy": 1.7614468371692977,
+      "contrast": 69.3230739495404,
+      "homogeneity": 0.9004309758863414,
+      "impasto_level": 0.8581486184620064,
+      "stroke_direction_consistency": 0.8296805472307234,
+      "edge_sharpness": 71.59069891496621,
+      "color_variation": 42.05921711238718,
+      "paint_thickness_variance": 15.93443081082765
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9488155085523743,
+      "confidence": 0.8686315136249847,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9488155085523743,
+      "confidence": 0.8686315136249847,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000011_1765270884",
+    "timestamp": "2025-12-09T10:01:24.676265",
+    "filename": "vermeer_view_of_delft.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "View of Delft",
+      "style": "Expressionism",
+      "year": "1862",
+      "medium": "Mixed Media",
+      "uploaded_by": "Researcher",
+      "filename": "vermeer_view_of_delft.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 38.64315711965782,
+      "stroke_width_mean": 5.1261094682867006,
+      "stroke_curvature_mean": 0.7496094875217729,
+      "texture_energy": 0.7360985924571823,
+      "texture_entropy": 2.7487289229643204,
+      "contrast": 53.86769520771711,
+      "homogeneity": 0.6408939908911782,
+      "impasto_level": 0.6841751431399425,
+      "stroke_direction_consistency": 0.885545418333295,
+      "edge_sharpness": 74.78114048229168,
+      "color_variation": 42.14563656994416,
+      "paint_thickness_variance": 18.204675664144883
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7546922354302114,
+      "confidence": 0.7673241603020085,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7546922354302114,
+      "confidence": 0.7673241603020085,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000009_1765270884",
+    "timestamp": "2025-12-09T10:01:24.706527",
+    "filename": "picasso_blue_nude.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Blue Nude",
+      "style": "Realism",
+      "year": "1610",
+      "medium": "Mixed Media",
+      "uploaded_by": "Art Institute",
+      "filename": "picasso_blue_nude.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 23.26211105311701,
+      "stroke_width_mean": 2.672507728875209,
+      "stroke_curvature_mean": 0.7047899753883038,
+      "texture_energy": 0.32805947541533786,
+      "texture_entropy": 3.745894240941948,
+      "contrast": 28.12552442340833,
+      "homogeneity": 0.4105791340533944,
+      "impasto_level": 0.24816773744425746,
+      "stroke_direction_consistency": 0.4730517553508112,
+      "edge_sharpness": 31.757141660052042,
+      "color_variation": 85.4355008894168,
+      "paint_thickness_variance": 31.66277135628656
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.30026816601351447,
+      "confidence": 0.5917136056003343,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.30026816601351447,
+      "confidence": 0.5917136056003343,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000024_1765270884",
+    "timestamp": "2025-12-09T10:01:24.716729",
+    "filename": "van_gogh_the_potato_eaters.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "The Potato Eaters",
+      "style": "Realism",
+      "year": "1806",
+      "medium": "Tempera",
+      "uploaded_by": "Private Collector",
+      "filename": "van_gogh_the_potato_eaters.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 3.994923603435783,
+      "stroke_width_mean": 4.6339099452889165,
+      "stroke_curvature_mean": 0.6980067761975688,
+      "texture_energy": 0.6622358014870688,
+      "texture_entropy": 5.071939876244467,
+      "contrast": 31.566089985392367,
+      "homogeneity": 0.1970256268349884,
+      "impasto_level": 0.04172567422692994,
+      "stroke_direction_consistency": 0.7420165976542569,
+      "edge_sharpness": 40.35283824622583,
+      "color_variation": 55.650795723805786,
+      "paint_thickness_variance": 13.199038844340862
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.36692265877597197,
+      "confidence": 0.5095660056156783,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.36692265877597197,
+      "confidence": 0.5095660056156783,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000021_1765270884",
+    "timestamp": "2025-12-09T10:01:24.684689",
+    "filename": "leonardo_da_vinci_the_last_supper.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "The Last Supper",
+      "style": "Impressionism",
+      "year": "1717",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_the_last_supper.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 41.022096391159664,
+      "stroke_width_mean": 4.517002098283481,
+      "stroke_curvature_mean": 0.7898952389834366,
+      "texture_energy": 0.9240618239549547,
+      "texture_entropy": 2.4860931772828687,
+      "contrast": 68.12876739626806,
+      "homogeneity": 0.641345816145349,
+      "impasto_level": 0.5172194253612594,
+      "stroke_direction_consistency": 0.6237554266402956,
+      "edge_sharpness": 78.34950305438895,
+      "color_variation": 49.109346651697294,
+      "paint_thickness_variance": 18.569714885742318
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8319456682208493,
+      "confidence": 0.99,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8319456682208493,
+      "confidence": 0.99,
+      "anomalies": [
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000030_1765270884",
+    "timestamp": "2025-12-09T10:01:24.728545",
+    "filename": "caravaggio_judith_beheading_holofernes.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "Judith Beheading Holofernes",
+      "style": "Expressionism",
+      "year": "1744",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "caravaggio_judith_beheading_holofernes.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.83568562596126,
+      "stroke_width_mean": 2.0794195111582607,
+      "stroke_curvature_mean": 0.31455607643103467,
+      "texture_energy": 0.4435197028494119,
+      "texture_entropy": 4.047426772208542,
+      "contrast": 5.6425107039491,
+      "homogeneity": 0.6266636544692841,
+      "impasto_level": 0.46640098610431846,
+      "stroke_direction_consistency": 0.9840533628130046,
+      "edge_sharpness": 50.198102905682546,
+      "color_variation": 29.732246775568523,
+      "paint_thickness_variance": 43.69737998636093
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.1031623321594316,
+      "confidence": 0.8107763094836498,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.1031623321594316,
+      "confidence": 0.8107763094836498,
+      "anomalies": [
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000025_1765270884",
+    "timestamp": "2025-12-09T10:01:24.717501",
+    "filename": "rembrandt_the_storm_on_the_sea_of_galilee.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Storm on the Sea of Galilee",
+      "style": "Renaissance",
+      "year": "1502",
+      "medium": "Mixed Media",
+      "uploaded_by": "Gallery",
+      "filename": "rembrandt_the_storm_on_the_sea_of_galilee.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 19.14360821875584,
+      "stroke_width_mean": 3.35988243303646,
+      "stroke_curvature_mean": 0.35136413914939507,
+      "texture_energy": 0.36351548010037926,
+      "texture_entropy": 4.405250420492094,
+      "contrast": 0.01,
+      "homogeneity": 0.4047374346735425,
+      "impasto_level": 0.2998234509127148,
+      "stroke_direction_consistency": 0.7314312637102415,
+      "edge_sharpness": 27.22555267772193,
+      "color_variation": 50.15568796892413,
+      "paint_thickness_variance": 42.84228204481342
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.1295014435126927,
+      "confidence": 0.8566889115269188,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.1295014435126927,
+      "confidence": 0.8566889115269188,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000003_1765270884",
+    "timestamp": "2025-12-09T10:01:24.669926",
+    "filename": "leonardo_da_vinci_the_last_supper.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "The Last Supper",
+      "style": "Surrealism",
+      "year": "1944",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_the_last_supper.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 31.552137632328304,
+      "stroke_width_mean": 6.940344477588637,
+      "stroke_curvature_mean": 0.8289282188949167,
+      "texture_energy": 0.7252184249190058,
+      "texture_entropy": 2.633138924836045,
+      "contrast": 51.71509971435483,
+      "homogeneity": 0.480559637675971,
+      "impasto_level": 0.787026880660961,
+      "stroke_direction_consistency": 0.8109798678545104,
+      "edge_sharpness": 80.66765443703169,
+      "color_variation": 43.99832419252134,
+      "paint_thickness_variance": 21.05135691701698
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8758162076564355,
+      "confidence": 0.8750968435318613,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8758162076564355,
+      "confidence": 0.8750968435318613,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000015_1765270884",
+    "timestamp": "2025-12-09T10:01:24.679334",
+    "filename": "rembrandt_the_anatomy_lesson.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Anatomy Lesson",
+      "style": "Renaissance",
+      "year": "1818",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "rembrandt_the_anatomy_lesson.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 24.659549795780862,
+      "stroke_width_mean": 5.2046814248489275,
+      "stroke_curvature_mean": 0.6306973497861621,
+      "texture_energy": 0.8411386031046296,
+      "texture_entropy": 2.673365187475153,
+      "contrast": 76.63376778036299,
+      "homogeneity": 0.5667005428611634,
+      "impasto_level": 0.738575677877832,
+      "stroke_direction_consistency": 0.7905436081154205,
+      "edge_sharpness": 72.22761610917543,
+      "color_variation": 40.34688570303456,
+      "paint_thickness_variance": 17.759237027496848
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9331547039634773,
+      "confidence": 0.95201693764871,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9331547039634773,
+      "confidence": 0.95201693764871,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000041_1765270884",
+    "timestamp": "2025-12-09T10:01:24.693220",
+    "filename": "leonardo_da_vinci_the_last_supper.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "The Last Supper",
+      "style": "Surrealism",
+      "year": "1781",
+      "medium": "Tempera",
+      "uploaded_by": "Researcher",
+      "filename": "leonardo_da_vinci_the_last_supper.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 40.65672522710296,
+      "stroke_width_mean": 1.2354166692161979,
+      "stroke_curvature_mean": 0.7944508837912289,
+      "texture_energy": 0.7910586344839518,
+      "texture_entropy": 2.268050165452272,
+      "contrast": 67.79827353306936,
+      "homogeneity": 0.7766357521842718,
+      "impasto_level": 0.7206409570764798,
+      "stroke_direction_consistency": 0.82265939073764,
+      "edge_sharpness": 70.09504839781083,
+      "color_variation": 59.60809022981338,
+      "paint_thickness_variance": 12.681313868971138
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8316237660463545,
+      "confidence": 0.9461236995038464,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8316237660463545,
+      "confidence": 0.9461236995038464,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000044_1765270884",
+    "timestamp": "2025-12-09T10:01:24.695271",
+    "filename": "monet_impression,_sunrise.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Impression, Sunrise",
+      "style": "Realism",
+      "year": "1903",
+      "medium": "Watercolor",
+      "uploaded_by": "Museum",
+      "filename": "monet_impression,_sunrise.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 20.851754152700373,
+      "stroke_width_mean": 5.020703709977898,
+      "stroke_curvature_mean": 0.816998139881293,
+      "texture_energy": 0.8026041423559384,
+      "texture_entropy": 3.01902048727195,
+      "contrast": 59.0344422030495,
+      "homogeneity": 0.7435987326130142,
+      "impasto_level": 0.7430011770263542,
+      "stroke_direction_consistency": 0.8146715806210442,
+      "edge_sharpness": 85.78663996589313,
+      "color_variation": 50.183145747279156,
+      "paint_thickness_variance": 19.489203297258733
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8083618466389071,
+      "confidence": 0.8267869977634343,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8083618466389071,
+      "confidence": 0.8267869977634343,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000046_1765270884",
+    "timestamp": "2025-12-09T10:01:24.745681",
+    "filename": "caravaggio_basket_of_fruit.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "Basket of Fruit",
+      "style": "Cubism",
+      "year": "1543",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "caravaggio_basket_of_fruit.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.102696177811195,
+      "stroke_width_mean": 3.0018249213896473,
+      "stroke_curvature_mean": 0.6090612903742495,
+      "texture_energy": 0.2791551527406424,
+      "texture_entropy": 3.3665032010768043,
+      "contrast": 0.01,
+      "homogeneity": 0.3220111926055651,
+      "impasto_level": 0.25144889241489093,
+      "stroke_direction_consistency": 0.46522732264936073,
+      "edge_sharpness": 58.446170813292895,
+      "color_variation": 76.63353742184032,
+      "paint_thickness_variance": 34.22069279149949
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.4518022837618332,
+      "confidence": 0.5328521427110138,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.4518022837618332,
+      "confidence": 0.5328521427110138,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000034_1765270884",
+    "timestamp": "2025-12-09T10:01:24.690506",
+    "filename": "vermeer_the_art_of_painting.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Art of Painting",
+      "style": "Impressionism",
+      "year": "1618",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "vermeer_the_art_of_painting.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.701711754655516,
+      "stroke_width_mean": 2.737968609036395,
+      "stroke_curvature_mean": 0.7450286098887006,
+      "texture_energy": 0.6969846384355849,
+      "texture_entropy": 2.817614366608891,
+      "contrast": 59.14006013352139,
+      "homogeneity": 0.43341280817148,
+      "impasto_level": 0.7405851936702657,
+      "stroke_direction_consistency": 0.8686289071260578,
+      "edge_sharpness": 62.748036449008055,
+      "color_variation": 40.89736824682696,
+      "paint_thickness_variance": 15.657098204180077
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9178051569698247,
+      "confidence": 0.7554505903951405,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9178051569698247,
+      "confidence": 0.7554505903951405,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000006_1765270884",
+    "timestamp": "2025-12-09T10:01:24.705315",
+    "filename": "rembrandt_the_night_watch.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Night Watch",
+      "style": "Renaissance",
+      "year": "1637",
+      "medium": "Mixed Media",
+      "uploaded_by": "Gallery",
+      "filename": "rembrandt_the_night_watch.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 13.093877871691673,
+      "stroke_width_mean": 4.398963766839238,
+      "stroke_curvature_mean": 0.7949254234280576,
+      "texture_energy": 0.525159862522595,
+      "texture_entropy": 3.622071928993557,
+      "contrast": 33.848828299716274,
+      "homogeneity": 0.4296127965208044,
+      "impasto_level": 0.01,
+      "stroke_direction_consistency": 0.6718382740534349,
+      "edge_sharpness": 44.63061986964331,
+      "color_variation": 38.00846868697067,
+      "paint_thickness_variance": 42.167774811693505
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3464639480469834,
+      "confidence": 0.8135646832061723,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3464639480469834,
+      "confidence": 0.8135646832061723,
+      "anomalies": [
+        "Unnaturally flat paint surface"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000043_1765270884",
+    "timestamp": "2025-12-09T10:01:24.694678",
+    "filename": "caravaggio_the_crucifixion_of_st_peter.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Crucifixion of St Peter",
+      "style": "Expressionism",
+      "year": "1809",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "caravaggio_the_crucifixion_of_st_peter.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 37.13676047552216,
+      "stroke_width_mean": 4.453256561001312,
+      "stroke_curvature_mean": 0.6141636222205178,
+      "texture_energy": 0.8814717748992297,
+      "texture_entropy": 3.2041089879578335,
+      "contrast": 55.05587697235891,
+      "homogeneity": 0.6444417534687221,
+      "impasto_level": 0.7214191749770917,
+      "stroke_direction_consistency": 0.9097954510982291,
+      "edge_sharpness": 63.72802988535575,
+      "color_variation": 41.283396091490914,
+      "paint_thickness_variance": 10.896164115077761
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8565411138679737,
+      "confidence": 0.99,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8565411138679737,
+      "confidence": 0.99,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000047_1765270884",
+    "timestamp": "2025-12-09T10:01:24.696590",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Surrealism",
+      "year": "1738",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Gallery",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 27.079202512095975,
+      "stroke_width_mean": 6.291568104609071,
+      "stroke_curvature_mean": 0.8311037260898277,
+      "texture_energy": 0.69179347286341,
+      "texture_entropy": 3.395306418818022,
+      "contrast": 72.90155702201639,
+      "homogeneity": 0.6836298902070609,
+      "impasto_level": 0.667691498659397,
+      "stroke_direction_consistency": 0.7753724887398461,
+      "edge_sharpness": 56.817249659393156,
+      "color_variation": 40.313657968290414,
+      "paint_thickness_variance": 20.601900194349348
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9041584454870581,
+      "confidence": 0.8423896730328214,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9041584454870581,
+      "confidence": 0.8423896730328214,
+      "anomalies": [
+        "Slightly soft edges"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000011_1765270884",
+    "timestamp": "2025-12-09T10:01:24.707314",
+    "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Lady with an Ermine",
+      "style": "Realism",
+      "year": "1512",
+      "medium": "Watercolor",
+      "uploaded_by": "Private Collector",
+      "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 19.392794699019973,
+      "stroke_width_mean": 1.0158808157802608,
+      "stroke_curvature_mean": 0.33281042749429834,
+      "texture_energy": 0.43985818112456543,
+      "texture_entropy": 4.2730542147279476,
+      "contrast": 28.549919891787596,
+      "homogeneity": 0.3127153116763176,
+      "impasto_level": 0.7383812578069491,
+      "stroke_direction_consistency": 0.4869126677617353,
+      "edge_sharpness": 40.91839774037771,
+      "color_variation": 75.17034901189979,
+      "paint_thickness_variance": 25.338635874426814
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2532749578405887,
+      "confidence": 0.7806153195964498,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2532749578405887,
+      "confidence": 0.7806153195964498,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000043_1765270884",
+    "timestamp": "2025-12-09T10:01:24.743478",
+    "filename": "monet_the_japanese_bridge.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "The Japanese Bridge",
+      "style": "Renaissance",
+      "year": "1690",
+      "medium": "Watercolor",
+      "uploaded_by": "Private Collector",
+      "filename": "monet_the_japanese_bridge.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 13.871077732496085,
+      "stroke_width_mean": 3.4503080495570995,
+      "stroke_curvature_mean": 0.539012741574143,
+      "texture_energy": 0.2769207682925998,
+      "texture_entropy": 2.8317602509759463,
+      "contrast": 36.327012021420586,
+      "homogeneity": 0.8127716638023248,
+      "impasto_level": 0.01,
+      "stroke_direction_consistency": 0.5648862776445722,
+      "edge_sharpness": 40.81832745106142,
+      "color_variation": 35.93778487735584,
+      "paint_thickness_variance": 31.695762700636497
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.36952398802057385,
+      "confidence": 0.5496712932615178,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.36952398802057385,
+      "confidence": 0.5496712932615178,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000029_1765270884",
+    "timestamp": "2025-12-09T10:01:24.688531",
+    "filename": "rembrandt_the_storm_on_the_sea_of_galilee.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Storm on the Sea of Galilee",
+      "style": "Surrealism",
+      "year": "1809",
+      "medium": "Mixed Media",
+      "uploaded_by": "Art Institute",
+      "filename": "rembrandt_the_storm_on_the_sea_of_galilee.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 35.23174564026896,
+      "stroke_width_mean": 4.116144617258867,
+      "stroke_curvature_mean": 0.6062334223582542,
+      "texture_energy": 0.8599440204161629,
+      "texture_entropy": 2.6507692191673304,
+      "contrast": 53.87723226731237,
+      "homogeneity": 0.7340342547473273,
+      "impasto_level": 1.079161253646467,
+      "stroke_direction_consistency": 0.8475208442005076,
+      "edge_sharpness": 68.75469130825631,
+      "color_variation": 44.29446367834397,
+      "paint_thickness_variance": 18.4361913132266
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9048688195209331,
+      "confidence": 0.7812819436801607,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9048688195209331,
+      "confidence": 0.7812819436801607,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000013_1765270884",
+    "timestamp": "2025-12-09T10:01:24.677823",
+    "filename": "vermeer_girl_with_a_pearl_earring.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "Girl with a Pearl Earring",
+      "style": "Baroque",
+      "year": "1872",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "vermeer_girl_with_a_pearl_earring.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 39.78123581050554,
+      "stroke_width_mean": 3.390417471067649,
+      "stroke_curvature_mean": 0.6918776029827937,
+      "texture_energy": 0.7568546926340826,
+      "texture_entropy": 2.6975431866691304,
+      "contrast": 59.11194451627389,
+      "homogeneity": 0.9921577609510375,
+      "impasto_level": 0.7704777605654769,
+      "stroke_direction_consistency": 0.8756454132563686,
+      "edge_sharpness": 60.92775474032469,
+      "color_variation": 45.813686428082335,
+      "paint_thickness_variance": 14.169368645933504
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8240494548686338,
+      "confidence": 0.7725223844673095,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8240494548686338,
+      "confidence": 0.7725223844673095,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000002_1765270884",
+    "timestamp": "2025-12-09T10:01:24.669152",
+    "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Lady with an Ermine",
+      "style": "Surrealism",
+      "year": "1786",
+      "medium": "Mixed Media",
+      "uploaded_by": "Private Collector",
+      "filename": "leonardo_da_vinci_lady_with_an_ermine.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 53.117363445140704,
+      "stroke_width_mean": 4.225698885302001,
+      "stroke_curvature_mean": 0.7995096712848068,
+      "texture_energy": 0.6707774270940401,
+      "texture_entropy": 2.634036996652814,
+      "contrast": 43.71930223731292,
+      "homogeneity": 0.9409627170364745,
+      "impasto_level": 0.765547018200101,
+      "stroke_direction_consistency": 0.940436787235306,
+      "edge_sharpness": 73.28471245640057,
+      "color_variation": 45.06889607589883,
+      "paint_thickness_variance": 18.803436327671356
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.99,
+      "confidence": 0.841367764033287,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.99,
+      "confidence": 0.841367764033287,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000013_1765270884",
+    "timestamp": "2025-12-09T10:01:24.708111",
+    "filename": "monet_water_lilies.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Water Lilies",
+      "style": "Expressionism",
+      "year": "1543",
+      "medium": "Mixed Media",
+      "uploaded_by": "Researcher",
+      "filename": "monet_water_lilies.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 10.654521823440305,
+      "stroke_width_mean": 0.1974766127368901,
+      "stroke_curvature_mean": 0.2719451373486596,
+      "texture_energy": 0.5463104923520092,
+      "texture_entropy": 5.9144899036708924,
+      "contrast": 19.38506929211799,
+      "homogeneity": 0.21452695764405919,
+      "impasto_level": 0.1968307798063415,
+      "stroke_direction_consistency": 0.522210487019198,
+      "edge_sharpness": 40.246341091848095,
+      "color_variation": 58.062481022855245,
+      "paint_thickness_variance": 20.143823672120046
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.40044423974901255,
+      "confidence": 0.99,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.40044423974901255,
+      "confidence": 0.99,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000039_1765270884",
+    "timestamp": "2025-12-09T10:01:24.740371",
+    "filename": "michelangelo_the_last_judgment.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "The Last Judgment",
+      "style": "Impressionism",
+      "year": "1730",
+      "medium": "Mixed Media",
+      "uploaded_by": "Gallery",
+      "filename": "michelangelo_the_last_judgment.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 14.91500825233632,
+      "stroke_width_mean": 3.1206863716724325,
+      "stroke_curvature_mean": 0.2528576012292282,
+      "texture_energy": 0.6624979683837475,
+      "texture_entropy": 3.163789041824467,
+      "contrast": 19.357333897091344,
+      "homogeneity": 0.7699667147556386,
+      "impasto_level": 0.4017539031762487,
+      "stroke_direction_consistency": 0.5709312634526285,
+      "edge_sharpness": 32.84119587871758,
+      "color_variation": 54.352012214834446,
+      "paint_thickness_variance": 21.87718992667933
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.15996170210694868,
+      "confidence": 0.8012637540491722,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.15996170210694868,
+      "confidence": 0.8012637540491722,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000004_1765270884",
+    "timestamp": "2025-12-09T10:01:24.704369",
+    "filename": "monet_rouen_cathedral_series.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Rouen Cathedral Series",
+      "style": "Impressionism",
+      "year": "1543",
+      "medium": "Mixed Media",
+      "uploaded_by": "Private Collector",
+      "filename": "monet_rouen_cathedral_series.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 2.535015932240439,
+      "stroke_width_mean": 2.9682368803806973,
+      "stroke_curvature_mean": 0.44015934057844364,
+      "texture_energy": 0.5523094115819432,
+      "texture_entropy": 3.6138726100034364,
+      "contrast": 27.043820888357708,
+      "homogeneity": 0.3900368064328513,
+      "impasto_level": 0.44504113217555663,
+      "stroke_direction_consistency": 0.6535694909951776,
+      "edge_sharpness": 53.85708097473448,
+      "color_variation": 68.1973196089583,
+      "paint_thickness_variance": 28.18434875104624
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.16819848957485,
+      "confidence": 0.7816666469178976,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.16819848957485,
+      "confidence": 0.7816666469178976,
+      "anomalies": [
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000012_1765270884",
+    "timestamp": "2025-12-09T10:01:24.677047",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Cubism",
+      "year": "1793",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 41.78396307188847,
+      "stroke_width_mean": 5.493480303138462,
+      "stroke_curvature_mean": 0.7095436478513958,
+      "texture_energy": 0.8029303068237856,
+      "texture_entropy": 3.2689294013684917,
+      "contrast": 57.15768668827501,
+      "homogeneity": 0.6238483604645058,
+      "impasto_level": 0.7237200508888278,
+      "stroke_direction_consistency": 0.867090213705272,
+      "edge_sharpness": 72.06993198587446,
+      "color_variation": 33.399113217789164,
+      "paint_thickness_variance": 17.168045321285483
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9076184540736965,
+      "confidence": 0.8360901925289617,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9076184540736965,
+      "confidence": 0.8360901925289617,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000002_1765270884",
+    "timestamp": "2025-12-09T10:01:24.700659",
+    "filename": "michelangelo_the_creation_of_adam.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "The Creation of Adam",
+      "style": "Baroque",
+      "year": "1794",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "michelangelo_the_creation_of_adam.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 12.742419562748333,
+      "stroke_width_mean": 1.478951521796585,
+      "stroke_curvature_mean": 0.8364094539225981,
+      "texture_energy": 0.311530288979643,
+      "texture_entropy": 3.4158309319216897,
+      "contrast": 39.99574017199308,
+      "homogeneity": 0.3814445657129893,
+      "impasto_level": 0.5033874659711367,
+      "stroke_direction_consistency": 0.42822133938104623,
+      "edge_sharpness": 32.32556422144043,
+      "color_variation": 50.729565975482686,
+      "paint_thickness_variance": 53.30046877237851
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.365248369454325,
+      "confidence": 0.6367670558061688,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.365248369454325,
+      "confidence": 0.6367670558061688,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000009_1765270884",
+    "timestamp": "2025-12-09T10:01:24.674685",
+    "filename": "leonardo_da_vinci_mona_lisa.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Mona Lisa",
+      "style": "Realism",
+      "year": "1868",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_mona_lisa.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 33.68231674551036,
+      "stroke_width_mean": 3.71551036300052,
+      "stroke_curvature_mean": 0.48407857627460615,
+      "texture_energy": 0.8502106030313517,
+      "texture_entropy": 3.2224879179895036,
+      "contrast": 70.08724160529593,
+      "homogeneity": 0.5362545677438991,
+      "impasto_level": 0.6087223202922337,
+      "stroke_direction_consistency": 0.917064154109742,
+      "edge_sharpness": 66.73489949603143,
+      "color_variation": 47.33807525096482,
+      "paint_thickness_variance": 11.720466020571013
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8082881274513236,
+      "confidence": 0.9678393261971708,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8082881274513236,
+      "confidence": 0.9678393261971708,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000036_1765270884",
+    "timestamp": "2025-12-09T10:01:24.734105",
+    "filename": "picasso_les_demoiselles_d'avignon.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Les Demoiselles d'Avignon",
+      "style": "Realism",
+      "year": "1843",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "picasso_les_demoiselles_d'avignon.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 6.1645137695938965,
+      "stroke_width_mean": 3.664765448402968,
+      "stroke_curvature_mean": 0.4874431697109156,
+      "texture_energy": 0.4444883120886963,
+      "texture_entropy": 4.319900950994932,
+      "contrast": 26.250795419675583,
+      "homogeneity": 0.6742165146041011,
+      "impasto_level": 0.5144154752099079,
+      "stroke_direction_consistency": 0.08282318351783302,
+      "edge_sharpness": 73.69110866607733,
+      "color_variation": 26.423640294005267,
+      "paint_thickness_variance": 17.97032322635812
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.21793314144637835,
+      "confidence": 0.9479268932125747,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.21793314144637835,
+      "confidence": 0.9479268932125747,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000035_1765270884",
+    "timestamp": "2025-12-09T10:01:24.690881",
+    "filename": "vermeer_the_art_of_painting.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Art of Painting",
+      "style": "Baroque",
+      "year": "1715",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "vermeer_the_art_of_painting.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 24.607231216746147,
+      "stroke_width_mean": 3.167737890933919,
+      "stroke_curvature_mean": 0.5408519946338599,
+      "texture_energy": 0.7693737465132093,
+      "texture_entropy": 3.142675103840209,
+      "contrast": 62.451806757916884,
+      "homogeneity": 0.6085012335459192,
+      "impasto_level": 0.8412377608168543,
+      "stroke_direction_consistency": 0.7573520617047778,
+      "edge_sharpness": 72.12358093891666,
+      "color_variation": 53.121295907329284,
+      "paint_thickness_variance": 13.964633053742947
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8180196423455824,
+      "confidence": 0.8246168836930284,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8180196423455824,
+      "confidence": 0.8246168836930284,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000022_1765270884",
+    "timestamp": "2025-12-09T10:01:24.714951",
+    "filename": "vermeer_view_of_delft.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "View of Delft",
+      "style": "Cubism",
+      "year": "1706",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Gallery",
+      "filename": "vermeer_view_of_delft.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 6.081094322638265,
+      "stroke_width_mean": 1.4708640089206053,
+      "stroke_curvature_mean": 0.8257848260356326,
+      "texture_energy": 0.06103683755101086,
+      "texture_entropy": 4.106507333778487,
+      "contrast": 20.632130809591047,
+      "homogeneity": 0.4841276860040669,
+      "impasto_level": 0.3460463127826409,
+      "stroke_direction_consistency": 0.2877373784770658,
+      "edge_sharpness": 43.642248068204744,
+      "color_variation": 52.455243157729555,
+      "paint_thickness_variance": 26.807790568595728
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.276889860412372,
+      "confidence": 0.9766048825162619,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.276889860412372,
+      "confidence": 0.9766048825162619,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000012_1765270884",
+    "timestamp": "2025-12-09T10:01:24.707716",
+    "filename": "picasso_les_demoiselles_d'avignon.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Les Demoiselles d'Avignon",
+      "style": "Baroque",
+      "year": "1894",
+      "medium": "Tempera",
+      "uploaded_by": "Gallery",
+      "filename": "picasso_les_demoiselles_d'avignon.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 16.707577899594348,
+      "stroke_width_mean": 3.0591283154817415,
+      "stroke_curvature_mean": 0.4066547123007912,
+      "texture_energy": 0.37228444994483156,
+      "texture_entropy": 5.217932156830537,
+      "contrast": 10.707481977466166,
+      "homogeneity": 0.34316196929441906,
+      "impasto_level": 0.18183218298976767,
+      "stroke_direction_consistency": 0.6023924341054718,
+      "edge_sharpness": 64.26511732511041,
+      "color_variation": 26.326197785933886,
+      "paint_thickness_variance": 33.383185089857236
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.13134861806525325,
+      "confidence": 0.8240095374195149,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.13134861806525325,
+      "confidence": 0.8240095374195149,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000003_1765270884",
+    "timestamp": "2025-12-09T10:01:24.701558",
+    "filename": "leonardo_da_vinci_vitruvian_man.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Vitruvian Man",
+      "style": "Cubism",
+      "year": "1960",
+      "medium": "Tempera",
+      "uploaded_by": "Researcher",
+      "filename": "leonardo_da_vinci_vitruvian_man.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 14.261342739746308,
+      "stroke_width_mean": 2.1148035971874286,
+      "stroke_curvature_mean": 0.5237999589707334,
+      "texture_energy": 0.48495710121516167,
+      "texture_entropy": 3.815688800116638,
+      "contrast": 12.772290884805882,
+      "homogeneity": 0.653119073011383,
+      "impasto_level": 0.41964403645438625,
+      "stroke_direction_consistency": 0.4068748247873935,
+      "edge_sharpness": 25.765750764002348,
+      "color_variation": 43.4283500906902,
+      "paint_thickness_variance": 15.748283093756008
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.4495104082717086,
+      "confidence": 0.910351981683338,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.4495104082717086,
+      "confidence": 0.910351981683338,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000001_1765270884",
+    "timestamp": "2025-12-09T10:01:24.699861",
+    "filename": "leonardo_da_vinci_vitruvian_man.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Vitruvian Man",
+      "style": "Expressionism",
+      "year": "1917",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Private Collector",
+      "filename": "leonardo_da_vinci_vitruvian_man.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 25.00029700914692,
+      "stroke_width_mean": 1.4169349159045552,
+      "stroke_curvature_mean": 0.01,
+      "texture_energy": 0.3775366207391059,
+      "texture_entropy": 4.901978432545622,
+      "contrast": 8.597325319556608,
+      "homogeneity": 0.7037277425744308,
+      "impasto_level": 0.30299863435821495,
+      "stroke_direction_consistency": 0.563519106212349,
+      "edge_sharpness": 58.59616284352844,
+      "color_variation": 67.2568554464809,
+      "paint_thickness_variance": 20.562948272069445
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.16104666481466995,
+      "confidence": 0.5426506590301983,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.16104666481466995,
+      "confidence": 0.5426506590301983,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000032_1765270884",
+    "timestamp": "2025-12-09T10:01:24.729939",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Impressionism",
+      "year": "1693",
+      "medium": "Tempera",
+      "uploaded_by": "Museum",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 11.437989885184335,
+      "stroke_width_mean": 3.21200672299347,
+      "stroke_curvature_mean": 0.07689112423662164,
+      "texture_energy": 0.5337630256729258,
+      "texture_entropy": 3.9202908481294947,
+      "contrast": 23.94668343520454,
+      "homogeneity": 0.5391580286199372,
+      "impasto_level": 0.21935090398021212,
+      "stroke_direction_consistency": 0.49430260250923,
+      "edge_sharpness": 61.59674681851986,
+      "color_variation": 54.12256630796986,
+      "paint_thickness_variance": 31.2770079676538
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2626130050814207,
+      "confidence": 0.5568173306893947,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2626130050814207,
+      "confidence": 0.5568173306893947,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000041_1765270884",
+    "timestamp": "2025-12-09T10:01:24.741989",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Surrealism",
+      "year": "1818",
+      "medium": "Watercolor",
+      "uploaded_by": "Private Collector",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 12.401210744549866,
+      "stroke_width_mean": 2.3294724318309146,
+      "stroke_curvature_mean": 0.8411375608448024,
+      "texture_energy": 0.3992278149913507,
+      "texture_entropy": 4.291793856011007,
+      "contrast": 13.042265800743438,
+      "homogeneity": 0.48520200655700196,
+      "impasto_level": 0.3851980672947921,
+      "stroke_direction_consistency": 0.3520788302056246,
+      "edge_sharpness": 44.58466705104355,
+      "color_variation": 66.33458370443711,
+      "paint_thickness_variance": 42.37814880602559
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.15352353939894633,
+      "confidence": 0.5,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.15352353939894633,
+      "confidence": 0.5,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000016_1765270884",
+    "timestamp": "2025-12-09T10:01:24.680046",
+    "filename": "leonardo_da_vinci_mona_lisa.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Mona Lisa",
+      "style": "Realism",
+      "year": "1729",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "leonardo_da_vinci_mona_lisa.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 32.81976878079276,
+      "stroke_width_mean": 4.571114660408771,
+      "stroke_curvature_mean": 0.806161487435167,
+      "texture_energy": 0.7820112517803208,
+      "texture_entropy": 2.0642728892959683,
+      "contrast": 50.63482162781116,
+      "homogeneity": 0.5726794995093291,
+      "impasto_level": 0.7980183665438664,
+      "stroke_direction_consistency": 0.8272556162681366,
+      "edge_sharpness": 72.78069438349782,
+      "color_variation": 41.144214324602565,
+      "paint_thickness_variance": 14.289088463119068
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.848512405678029,
+      "confidence": 0.890970750929997,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.848512405678029,
+      "confidence": 0.890970750929997,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000014_1765270884",
+    "timestamp": "2025-12-09T10:01:24.708504",
+    "filename": "vermeer_the_art_of_painting.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Art of Painting",
+      "style": "Cubism",
+      "year": "1563",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "vermeer_the_art_of_painting.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 14.38428350418894,
+      "stroke_width_mean": 2.9853300962489677,
+      "stroke_curvature_mean": 0.08799122677767296,
+      "texture_energy": 0.08697026546143832,
+      "texture_entropy": 2.692342768367996,
+      "contrast": 19.549094522584934,
+      "homogeneity": 0.5086809851567862,
+      "impasto_level": 0.4311020710758361,
+      "stroke_direction_consistency": 0.8041821057626051,
+      "edge_sharpness": 39.961205003167535,
+      "color_variation": 32.7196244696746,
+      "paint_thickness_variance": 36.34357878230237
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.36470708611530395,
+      "confidence": 0.7572312320731678,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.36470708611530395,
+      "confidence": 0.7572312320731678,
+      "anomalies": [
+        "Low texture energy",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000007_1765270884",
+    "timestamp": "2025-12-09T10:01:24.673054",
+    "filename": "monet_water_lilies.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Water Lilies",
+      "style": "Expressionism",
+      "year": "1546",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Gallery",
+      "filename": "monet_water_lilies.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 31.1552435662563,
+      "stroke_width_mean": 2.787983672988756,
+      "stroke_curvature_mean": 0.8226328005628076,
+      "texture_energy": 0.8407973545148304,
+      "texture_entropy": 2.5158046798084546,
+      "contrast": 70.04734360691451,
+      "homogeneity": 0.6115321499414789,
+      "impasto_level": 0.7887134255182339,
+      "stroke_direction_consistency": 0.9146791283241884,
+      "edge_sharpness": 77.27397151582167,
+      "color_variation": 36.851543016524644,
+      "paint_thickness_variance": 21.95269810236589
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7140565199050108,
+      "confidence": 0.912468911347411,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7140565199050108,
+      "confidence": 0.912468911347411,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000031_1765270884",
+    "timestamp": "2025-12-09T10:01:24.689333",
+    "filename": "van_gogh_the_potato_eaters.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "The Potato Eaters",
+      "style": "Renaissance",
+      "year": "2007",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "van_gogh_the_potato_eaters.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 26.616056096036253,
+      "stroke_width_mean": 3.734362486540132,
+      "stroke_curvature_mean": 0.6793636608682919,
+      "texture_energy": 0.8129423953201868,
+      "texture_entropy": 3.0470027258484023,
+      "contrast": 68.66722878728181,
+      "homogeneity": 0.7117920412841336,
+      "impasto_level": 0.5830490429768656,
+      "stroke_direction_consistency": 0.8832194350236698,
+      "edge_sharpness": 59.80141663928868,
+      "color_variation": 48.41562417779427,
+      "paint_thickness_variance": 18.946209543417314
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7857554163054663,
+      "confidence": 0.9620153866187852,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7857554163054663,
+      "confidence": 0.9620153866187852,
+      "anomalies": [
+        "Slightly soft edges"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000031_1765270884",
+    "timestamp": "2025-12-09T10:01:24.729236",
+    "filename": "vermeer_the_milkmaid.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Milkmaid",
+      "style": "Surrealism",
+      "year": "1518",
+      "medium": "Watercolor",
+      "uploaded_by": "Museum",
+      "filename": "vermeer_the_milkmaid.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 10.649233827525304,
+      "stroke_width_mean": 0.01,
+      "stroke_curvature_mean": 0.06516418332942642,
+      "texture_energy": 0.4707994434801236,
+      "texture_entropy": 5.044932893263658,
+      "contrast": 4.200859214435212,
+      "homogeneity": 0.520267096632913,
+      "impasto_level": 0.37448988603015376,
+      "stroke_direction_consistency": 0.8400681969107908,
+      "edge_sharpness": 55.162951549863074,
+      "color_variation": 68.14021071086897,
+      "paint_thickness_variance": 15.438062913633024
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.09393577704281222,
+      "confidence": 0.5625787334664825,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.09393577704281222,
+      "confidence": 0.5625787334664825,
+      "anomalies": [
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000010_1765270884",
+    "timestamp": "2025-12-09T10:01:24.675435",
+    "filename": "monet_rouen_cathedral_series.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Rouen Cathedral Series",
+      "style": "Impressionism",
+      "year": "1645",
+      "medium": "Tempera",
+      "uploaded_by": "Museum",
+      "filename": "monet_rouen_cathedral_series.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 27.19090291647172,
+      "stroke_width_mean": 5.26020160439238,
+      "stroke_curvature_mean": 0.7693500881333198,
+      "texture_energy": 0.6620733134690834,
+      "texture_entropy": 2.467890851982537,
+      "contrast": 68.04203400528104,
+      "homogeneity": 0.7537619720956822,
+      "impasto_level": 0.783175194838898,
+      "stroke_direction_consistency": 0.6201947383206007,
+      "edge_sharpness": 65.0100824408237,
+      "color_variation": 49.38227120388724,
+      "paint_thickness_variance": 16.53460337639857
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.99,
+      "confidence": 0.7479023832628933,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.99,
+      "confidence": 0.7479023832628933,
+      "anomalies": [
+        "Minor stroke inconsistencies"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000000_1765270884",
+    "timestamp": "2025-12-09T10:01:24.699034",
+    "filename": "leonardo_da_vinci_mona_lisa.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Mona Lisa",
+      "style": "Surrealism",
+      "year": "1832",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "leonardo_da_vinci_mona_lisa.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 23.313737987981362,
+      "stroke_width_mean": 2.2323450337530524,
+      "stroke_curvature_mean": 0.22059526172217236,
+      "texture_energy": 0.5602079762806923,
+      "texture_entropy": 3.5982985638809386,
+      "contrast": 26.7144290720293,
+      "homogeneity": 0.4114225049325325,
+      "impasto_level": 0.5181238660387806,
+      "stroke_direction_consistency": 0.18173955639194034,
+      "edge_sharpness": 41.33515851632282,
+      "color_variation": 82.59751787691985,
+      "paint_thickness_variance": 26.409213611595916
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.34354348677673396,
+      "confidence": 0.9633394626740943,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.34354348677673396,
+      "confidence": 0.9633394626740943,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000032_1765270884",
+    "timestamp": "2025-12-09T10:01:24.689725",
+    "filename": "van_gogh_sunflowers.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Sunflowers",
+      "style": "Cubism",
+      "year": "1835",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "van_gogh_sunflowers.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 39.75762557138513,
+      "stroke_width_mean": 5.23647787786341,
+      "stroke_curvature_mean": 0.8033952255056456,
+      "texture_energy": 0.8447663421160674,
+      "texture_entropy": 3.17881977031374,
+      "contrast": 69.19098565107859,
+      "homogeneity": 0.6827513314708187,
+      "impasto_level": 0.5612800810006655,
+      "stroke_direction_consistency": 0.7625367805470211,
+      "edge_sharpness": 67.97366772676413,
+      "color_variation": 50.74679591001695,
+      "paint_thickness_variance": 10.105245418793608
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9269626848610005,
+      "confidence": 0.8397786605859987,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9269626848610005,
+      "confidence": 0.8397786605859987,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000016_1765270884",
+    "timestamp": "2025-12-09T10:01:24.709265",
+    "filename": "monet_rouen_cathedral_series.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Rouen Cathedral Series",
+      "style": "Realism",
+      "year": "1822",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "monet_rouen_cathedral_series.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 25.25089677142784,
+      "stroke_width_mean": 1.6780697746530655,
+      "stroke_curvature_mean": 0.676338951634592,
+      "texture_energy": 0.4473471469720859,
+      "texture_entropy": 4.449208389936713,
+      "contrast": 16.19349552147411,
+      "homogeneity": 0.4952232918365,
+      "impasto_level": 0.614170265002602,
+      "stroke_direction_consistency": 0.5576994303358443,
+      "edge_sharpness": 65.43785187781215,
+      "color_variation": 68.21721687707175,
+      "paint_thickness_variance": 19.089410357355845
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3622557184038506,
+      "confidence": 0.666801691032616,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3622557184038506,
+      "confidence": 0.666801691032616,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000005_1765270884",
+    "timestamp": "2025-12-09T10:01:24.671540",
+    "filename": "vermeer_the_milkmaid.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "The Milkmaid",
+      "style": "Impressionism",
+      "year": "1978",
+      "medium": "Watercolor",
+      "uploaded_by": "Gallery",
+      "filename": "vermeer_the_milkmaid.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 44.06330957022902,
+      "stroke_width_mean": 3.2515215362146614,
+      "stroke_curvature_mean": 0.874755493080194,
+      "texture_energy": 0.8213003855445367,
+      "texture_entropy": 2.5374071374077762,
+      "contrast": 72.61900581491183,
+      "homogeneity": 0.7436059804675125,
+      "impasto_level": 0.7751685372891369,
+      "stroke_direction_consistency": 0.930717849339033,
+      "edge_sharpness": 82.92667887390314,
+      "color_variation": 40.67756994246416,
+      "paint_thickness_variance": 14.866749522398456
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9789179441661107,
+      "confidence": 0.8665276387297286,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9789179441661107,
+      "confidence": 0.8665276387297286,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000028_1765270884",
+    "timestamp": "2025-12-09T10:01:24.727092",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Surrealism",
+      "year": "1941",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 13.410280519168749,
+      "stroke_width_mean": 1.6217050797528907,
+      "stroke_curvature_mean": 0.21296963376500683,
+      "texture_energy": 0.7622719778941439,
+      "texture_entropy": 3.9922872728041856,
+      "contrast": 11.428697093833101,
+      "homogeneity": 0.179099403468726,
+      "impasto_level": 0.3167783857777384,
+      "stroke_direction_consistency": 0.6063759246815031,
+      "edge_sharpness": 62.974523078752156,
+      "color_variation": 60.71240790083891,
+      "paint_thickness_variance": 45.05481367969836
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.25769099388940275,
+      "confidence": 0.6465617250729648,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.25769099388940275,
+      "confidence": 0.6465617250729648,
+      "anomalies": [
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000027_1765270884",
+    "timestamp": "2025-12-09T10:01:24.725823",
+    "filename": "picasso_les_demoiselles_d'avignon.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Les Demoiselles d'Avignon",
+      "style": "Expressionism",
+      "year": "1955",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Private Collector",
+      "filename": "picasso_les_demoiselles_d'avignon.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 8.644546039535637,
+      "stroke_width_mean": 2.8632668004345776,
+      "stroke_curvature_mean": 0.01,
+      "texture_energy": 0.12322808469099567,
+      "texture_entropy": 3.683136174921678,
+      "contrast": 32.03934257210693,
+      "homogeneity": 0.10930488085310813,
+      "impasto_level": 0.47939137851904245,
+      "stroke_direction_consistency": 0.3645218383280713,
+      "edge_sharpness": 80.77918407834545,
+      "color_variation": 64.24107928435824,
+      "paint_thickness_variance": 29.348509699261896
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3001351040287566,
+      "confidence": 0.7767319281629554,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3001351040287566,
+      "confidence": 0.7767319281629554,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000033_1765270884",
+    "timestamp": "2025-12-09T10:01:24.730678",
+    "filename": "leonardo_da_vinci_mona_lisa.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "Mona Lisa",
+      "style": "Baroque",
+      "year": "1640",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_mona_lisa.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.094584620575365,
+      "stroke_width_mean": 0.633623690704707,
+      "stroke_curvature_mean": 0.4926697120597693,
+      "texture_energy": 0.43698923905951226,
+      "texture_entropy": 3.6383555384501016,
+      "contrast": 20.908578691334778,
+      "homogeneity": 0.25777294646823423,
+      "impasto_level": 0.2420334283039693,
+      "stroke_direction_consistency": 0.6881934875914548,
+      "edge_sharpness": 67.89891461921847,
+      "color_variation": 86.88813446640361,
+      "paint_thickness_variance": 29.11826467800275
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.359652155554567,
+      "confidence": 0.5518469189493629,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.359652155554567,
+      "confidence": 0.5518469189493629,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000047_1765270884",
+    "timestamp": "2025-12-09T10:01:24.746398",
+    "filename": "monet_impression,_sunrise.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Impression, Sunrise",
+      "style": "Surrealism",
+      "year": "1819",
+      "medium": "Tempera",
+      "uploaded_by": "Researcher",
+      "filename": "monet_impression,_sunrise.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 10.32875748722117,
+      "stroke_width_mean": 0.9425978808004472,
+      "stroke_curvature_mean": 0.3322036954852085,
+      "texture_energy": 0.018887084410217525,
+      "texture_entropy": 4.361351023338022,
+      "contrast": 15.104791053946828,
+      "homogeneity": 0.3573469533721763,
+      "impasto_level": 0.10919955712555535,
+      "stroke_direction_consistency": 0.8625081263331451,
+      "edge_sharpness": 47.49622485290271,
+      "color_variation": 48.455350848455296,
+      "paint_thickness_variance": 37.69325067694842
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.30835630212259585,
+      "confidence": 0.99,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.30835630212259585,
+      "confidence": 0.99,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000014_1765270884",
+    "timestamp": "2025-12-09T10:01:24.678587",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Renaissance",
+      "year": "1526",
+      "medium": "Watercolor",
+      "uploaded_by": "Museum",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 28.348433959814585,
+      "stroke_width_mean": 3.913991089234254,
+      "stroke_curvature_mean": 0.6810443774496828,
+      "texture_energy": 0.9051234871437096,
+      "texture_entropy": 1.6915332475144187,
+      "contrast": 82.38899241902128,
+      "homogeneity": 0.8837927365088694,
+      "impasto_level": 0.8518360602442013,
+      "stroke_direction_consistency": 0.7456125455033158,
+      "edge_sharpness": 86.45077496971426,
+      "color_variation": 40.71563675498995,
+      "paint_thickness_variance": 14.774839296946158
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.6981997170255092,
+      "confidence": 0.7773517830442517,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.6981997170255092,
+      "confidence": 0.7773517830442517,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000038_1765270884",
+    "timestamp": "2025-12-09T10:01:24.692014",
+    "filename": "picasso_the_weeping_woman.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "The Weeping Woman",
+      "style": "Renaissance",
+      "year": "1838",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Private Collector",
+      "filename": "picasso_the_weeping_woman.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 24.62661849624148,
+      "stroke_width_mean": 5.744567668688232,
+      "stroke_curvature_mean": 0.6524123825120117,
+      "texture_energy": 0.612929516649221,
+      "texture_entropy": 3.2936146395822368,
+      "contrast": 59.20267651681916,
+      "homogeneity": 0.6875881579877164,
+      "impasto_level": 0.9796623848845698,
+      "stroke_direction_consistency": 1.0116580515052813,
+      "edge_sharpness": 73.22406387477477,
+      "color_variation": 46.97707904476004,
+      "paint_thickness_variance": 15.073765909904337
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8532586059037307,
+      "confidence": 0.8253294389842033,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8532586059037307,
+      "confidence": 0.8253294389842033,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000048_1765270884",
+    "timestamp": "2025-12-09T10:01:24.747121",
+    "filename": "van_gogh_wheat_field_with_cypresses.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Wheat Field with Cypresses",
+      "style": "Expressionism",
+      "year": "1563",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "van_gogh_wheat_field_with_cypresses.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 6.3341978630364375,
+      "stroke_width_mean": 3.662231002353674,
+      "stroke_curvature_mean": 0.5616700480211968,
+      "texture_energy": 0.5357314061671127,
+      "texture_entropy": 3.9158504573799373,
+      "contrast": 34.90896967934419,
+      "homogeneity": 0.43600384707398554,
+      "impasto_level": 0.1714351694624317,
+      "stroke_direction_consistency": 0.33380626142516834,
+      "edge_sharpness": 70.76461988497309,
+      "color_variation": 25.896573808321307,
+      "paint_thickness_variance": 25.415505199092816
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.19092033261823105,
+      "confidence": 0.7571686636461306,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.19092033261823105,
+      "confidence": 0.7571686636461306,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000037_1765270884",
+    "timestamp": "2025-12-09T10:01:24.735947",
+    "filename": "leonardo_da_vinci_the_last_supper.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "The Last Supper",
+      "style": "Renaissance",
+      "year": "2005",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_the_last_supper.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 14.838204932953055,
+      "stroke_width_mean": 3.212781582324321,
+      "stroke_curvature_mean": 0.01,
+      "texture_energy": 0.07204463003659184,
+      "texture_entropy": 3.6185266552452986,
+      "contrast": 28.886370839642925,
+      "homogeneity": 0.4517765872790706,
+      "impasto_level": 0.37375248852789755,
+      "stroke_direction_consistency": 0.5263188611456646,
+      "edge_sharpness": 38.5180600191683,
+      "color_variation": 65.56607489239147,
+      "paint_thickness_variance": 15.917041849466559
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.1955719176354714,
+      "confidence": 0.5981608981863364,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.1955719176354714,
+      "confidence": 0.5981608981863364,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000044_1765270884",
+    "timestamp": "2025-12-09T10:01:24.744221",
+    "filename": "van_gogh_wheat_field_with_cypresses.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Wheat Field with Cypresses",
+      "style": "Realism",
+      "year": "1762",
+      "medium": "Watercolor",
+      "uploaded_by": "Private Collector",
+      "filename": "van_gogh_wheat_field_with_cypresses.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 18.272383390140142,
+      "stroke_width_mean": 3.027556747842564,
+      "stroke_curvature_mean": 0.6289881435574132,
+      "texture_energy": 0.43882345674059575,
+      "texture_entropy": 4.104665673265801,
+      "contrast": 7.023908028930093,
+      "homogeneity": 0.4451383043380735,
+      "impasto_level": 0.49591061919475543,
+      "stroke_direction_consistency": 0.7444465760153827,
+      "edge_sharpness": 31.318595722372013,
+      "color_variation": 55.71368930933573,
+      "paint_thickness_variance": 36.98060907864613
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3570220952518092,
+      "confidence": 0.8719946704252545,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3570220952518092,
+      "confidence": 0.8719946704252545,
+      "anomalies": [
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000030_1765270884",
+    "timestamp": "2025-12-09T10:01:24.688932",
+    "filename": "van_gogh_starry_night.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Starry Night",
+      "style": "Cubism",
+      "year": "1594",
+      "medium": "Tempera",
+      "uploaded_by": "Researcher",
+      "filename": "van_gogh_starry_night.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 32.135837930972855,
+      "stroke_width_mean": 5.360606609128631,
+      "stroke_curvature_mean": 0.9337505682438226,
+      "texture_energy": 0.7345089036293829,
+      "texture_entropy": 3.5143821186975264,
+      "contrast": 70.38063438894103,
+      "homogeneity": 0.6999823495408843,
+      "impasto_level": 0.8932997696601003,
+      "stroke_direction_consistency": 0.9503292446708786,
+      "edge_sharpness": 51.838761084643735,
+      "color_variation": 36.89637545806497,
+      "paint_thickness_variance": 16.92683851729165
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9317322016414191,
+      "confidence": 0.7313500946848297,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9317322016414191,
+      "confidence": 0.7313500946848297,
+      "anomalies": [
+        "Slightly soft edges"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000049_1765270884",
+    "timestamp": "2025-12-09T10:01:24.747828",
+    "filename": "rembrandt_self-portrait.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "Self-Portrait",
+      "style": "Cubism",
+      "year": "1806",
+      "medium": "Watercolor",
+      "uploaded_by": "Researcher",
+      "filename": "rembrandt_self-portrait.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 7.146026533420425,
+      "stroke_width_mean": 0.5928191615618152,
+      "stroke_curvature_mean": 0.6324876273662925,
+      "texture_energy": 0.7781799302042666,
+      "texture_entropy": 4.194980133360438,
+      "contrast": 27.189507373963327,
+      "homogeneity": 0.46708349492199275,
+      "impasto_level": 0.39714601080261114,
+      "stroke_direction_consistency": 0.7648030179092552,
+      "edge_sharpness": 65.7029568295436,
+      "color_variation": 44.60228572631933,
+      "paint_thickness_variance": 27.40095237319155
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.09390753913595504,
+      "confidence": 0.6120083404372822,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.09390753913595504,
+      "confidence": 0.6120083404372822,
+      "anomalies": [],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000018_1765270884",
+    "timestamp": "2025-12-09T10:01:24.711007",
+    "filename": "picasso_les_demoiselles_d'avignon.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Les Demoiselles d'Avignon",
+      "style": "Impressionism",
+      "year": "1727",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Gallery",
+      "filename": "picasso_les_demoiselles_d'avignon.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 22.298562375672688,
+      "stroke_width_mean": 3.0094887962352233,
+      "stroke_curvature_mean": 0.4312471324797796,
+      "texture_energy": 0.6273564811495724,
+      "texture_entropy": 3.2147277257591353,
+      "contrast": 16.916127962300706,
+      "homogeneity": 0.5444157901988539,
+      "impasto_level": 0.21177659983547614,
+      "stroke_direction_consistency": 0.5521123102464937,
+      "edge_sharpness": 74.03383170122217,
+      "color_variation": 46.86516495216996,
+      "paint_thickness_variance": 9.884380888489442
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2218289569445981,
+      "confidence": 0.6740801751220684,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2218289569445981,
+      "confidence": 0.6740801751220684,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000007_1765270884",
+    "timestamp": "2025-12-09T10:01:24.705727",
+    "filename": "picasso_guernica.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "Guernica",
+      "style": "Expressionism",
+      "year": "2003",
+      "medium": "Tempera",
+      "uploaded_by": "Gallery",
+      "filename": "picasso_guernica.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 22.731564216733428,
+      "stroke_width_mean": 0.33913666467538794,
+      "stroke_curvature_mean": 0.1729108542049196,
+      "texture_energy": 0.11436009890495885,
+      "texture_entropy": 2.7544646089753866,
+      "contrast": 30.85509267619984,
+      "homogeneity": 0.42714547786960266,
+      "impasto_level": 0.4781018516411246,
+      "stroke_direction_consistency": 0.7875846134379672,
+      "edge_sharpness": 65.40114771021139,
+      "color_variation": 49.62987506009216,
+      "paint_thickness_variance": 33.813229620852034
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.01,
+      "confidence": 0.5450811028004194,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.01,
+      "confidence": 0.5450811028004194,
+      "anomalies": [
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000023_1765270884",
+    "timestamp": "2025-12-09T10:01:24.715975",
+    "filename": "van_gogh_sunflowers.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "Sunflowers",
+      "style": "Cubism",
+      "year": "1518",
+      "medium": "Tempera",
+      "uploaded_by": "Private Collector",
+      "filename": "van_gogh_sunflowers.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 7.028452517410637,
+      "stroke_width_mean": 2.5656375177951234,
+      "stroke_curvature_mean": 0.27605726079849113,
+      "texture_energy": 0.3800898697306174,
+      "texture_entropy": 4.18713080551949,
+      "contrast": 17.479286413347925,
+      "homogeneity": 0.47306897874747433,
+      "impasto_level": 0.09326846034204994,
+      "stroke_direction_consistency": 0.021884244490617766,
+      "edge_sharpness": 77.14093014551932,
+      "color_variation": 98.03485039431357,
+      "paint_thickness_variance": 18.718237389312716
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.14363615503949978,
+      "confidence": 0.657852053869753,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.14363615503949978,
+      "confidence": 0.657852053869753,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000010_1765270884",
+    "timestamp": "2025-12-09T10:01:24.706915",
+    "filename": "van_gogh_the_potato_eaters.jpg",
+    "metadata": {
+      "artist": "Van Gogh",
+      "title": "The Potato Eaters",
+      "style": "Impressionism",
+      "year": "1500",
+      "medium": "Mixed Media",
+      "uploaded_by": "Researcher",
+      "filename": "van_gogh_the_potato_eaters.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 17.444584427531883,
+      "stroke_width_mean": 1.2464887056104308,
+      "stroke_curvature_mean": 0.052670000837801934,
+      "texture_energy": 0.6774641105781991,
+      "texture_entropy": 4.775774923726572,
+      "contrast": 20.4820016862888,
+      "homogeneity": 0.6067832627335215,
+      "impasto_level": 0.37802857828331315,
+      "stroke_direction_consistency": 0.01,
+      "edge_sharpness": 69.22188039767627,
+      "color_variation": 74.91895117267435,
+      "paint_thickness_variance": 19.061376952297344
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2816533727082424,
+      "confidence": 0.6629344997192151,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2816533727082424,
+      "confidence": 0.6629344997192151,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000023_1765270884",
+    "timestamp": "2025-12-09T10:01:24.686087",
+    "filename": "rembrandt_self-portrait.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "Self-Portrait",
+      "style": "Renaissance",
+      "year": "1738",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "rembrandt_self-portrait.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 50.2384662991492,
+      "stroke_width_mean": 4.617967982534885,
+      "stroke_curvature_mean": 0.396545280066581,
+      "texture_energy": 0.8945560168308205,
+      "texture_entropy": 3.005912404793408,
+      "contrast": 61.16424782148566,
+      "homogeneity": 0.901931519732714,
+      "impasto_level": 0.7795610868186389,
+      "stroke_direction_consistency": 0.8247328662838159,
+      "edge_sharpness": 73.56542701551335,
+      "color_variation": 35.91917635845979,
+      "paint_thickness_variance": 19.602889249308646
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.9507627693455888,
+      "confidence": 0.8692947728621221,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.9507627693455888,
+      "confidence": 0.8692947728621221,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000020_1765270884",
+    "timestamp": "2025-12-09T10:01:24.713275",
+    "filename": "monet_impression,_sunrise.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "Impression, Sunrise",
+      "style": "Baroque",
+      "year": "1597",
+      "medium": "Watercolor",
+      "uploaded_by": "Researcher",
+      "filename": "monet_impression,_sunrise.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.553880880348379,
+      "stroke_width_mean": 2.45553188804157,
+      "stroke_curvature_mean": 0.08157614061970675,
+      "texture_energy": 0.37044786635282545,
+      "texture_entropy": 4.590215525735992,
+      "contrast": 13.443156280409118,
+      "homogeneity": 0.201028305231271,
+      "impasto_level": 0.39661106219852393,
+      "stroke_direction_consistency": 0.4706706514625723,
+      "edge_sharpness": 47.53700622859434,
+      "color_variation": 69.2867780389578,
+      "paint_thickness_variance": 26.119728457344046
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2346570633865083,
+      "confidence": 0.9845325438010484,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2346570633865083,
+      "confidence": 0.9845325438010484,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000008_1765270884",
+    "timestamp": "2025-12-09T10:01:24.706121",
+    "filename": "michelangelo_the_last_judgment.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "The Last Judgment",
+      "style": "Surrealism",
+      "year": "1994",
+      "medium": "Watercolor",
+      "uploaded_by": "Art Institute",
+      "filename": "michelangelo_the_last_judgment.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 16.05295119802625,
+      "stroke_width_mean": 2.1463935859106216,
+      "stroke_curvature_mean": 0.24395572555798428,
+      "texture_energy": 0.270083309375976,
+      "texture_entropy": 2.5958286531226626,
+      "contrast": 42.47968372726555,
+      "homogeneity": 0.9305771909268654,
+      "impasto_level": 0.4820186296267074,
+      "stroke_direction_consistency": 1.1507290831235615,
+      "edge_sharpness": 37.66809682708903,
+      "color_variation": 63.19418045696621,
+      "paint_thickness_variance": 26.92993361350562
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.19628330606876399,
+      "confidence": 0.797428486337269,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.19628330606876399,
+      "confidence": 0.797428486337269,
+      "anomalies": [
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000024_1765270884",
+    "timestamp": "2025-12-09T10:01:24.686497",
+    "filename": "monet_the_japanese_bridge.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "The Japanese Bridge",
+      "style": "Surrealism",
+      "year": "1943",
+      "medium": "Mixed Media",
+      "uploaded_by": "Art Institute",
+      "filename": "monet_the_japanese_bridge.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 42.82585182869514,
+      "stroke_width_mean": 2.186096857391702,
+      "stroke_curvature_mean": 0.7727008151109411,
+      "texture_energy": 0.7473237646356495,
+      "texture_entropy": 2.964064030974763,
+      "contrast": 60.39736486890823,
+      "homogeneity": 0.4232516479247568,
+      "impasto_level": 0.4566328807085691,
+      "stroke_direction_consistency": 0.9392248307408482,
+      "edge_sharpness": 66.04856218716245,
+      "color_variation": 49.156223016805896,
+      "paint_thickness_variance": 15.427527105810686
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.99,
+      "confidence": 0.8143922961431854,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.99,
+      "confidence": 0.8143922961431854,
+      "anomalies": [
+        "Light paint application"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000040_1765270884",
+    "timestamp": "2025-12-09T10:01:24.741218",
+    "filename": "caravaggio_the_crucifixion_of_st_peter.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Crucifixion of St Peter",
+      "style": "Impressionism",
+      "year": "1830",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "caravaggio_the_crucifixion_of_st_peter.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.982403729462556,
+      "stroke_width_mean": 1.1933430361695283,
+      "stroke_curvature_mean": 0.4863195093557887,
+      "texture_energy": 0.21865231583799655,
+      "texture_entropy": 4.309202231192593,
+      "contrast": 19.69004134859314,
+      "homogeneity": 0.5981361761333556,
+      "impasto_level": 0.5210197947899695,
+      "stroke_direction_consistency": 0.30559359951017084,
+      "edge_sharpness": 21.85471220633114,
+      "color_variation": 79.32720225935844,
+      "paint_thickness_variance": 16.073690811223532
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2464428523738327,
+      "confidence": 0.5994538553293972,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2464428523738327,
+      "confidence": 0.5994538553293972,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Abnormal edge characteristics",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000029_1765270884",
+    "timestamp": "2025-12-09T10:01:24.727845",
+    "filename": "leonardo_da_vinci_the_last_supper.jpg",
+    "metadata": {
+      "artist": "Leonardo da Vinci",
+      "title": "The Last Supper",
+      "style": "Renaissance",
+      "year": "1630",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "leonardo_da_vinci_the_last_supper.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 11.28149426745667,
+      "stroke_width_mean": 0.9518573187406194,
+      "stroke_curvature_mean": 0.04262212769608964,
+      "texture_energy": 0.338295229462964,
+      "texture_entropy": 5.210989679287863,
+      "contrast": 32.76594092369504,
+      "homogeneity": 0.01,
+      "impasto_level": 0.35435746782863786,
+      "stroke_direction_consistency": 0.5573758289281142,
+      "edge_sharpness": 48.01058479303661,
+      "color_variation": 40.84443043612154,
+      "paint_thickness_variance": 28.110634240117875
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.04288905469962229,
+      "confidence": 0.7471530889343005,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.04288905469962229,
+      "confidence": 0.7471530889343005,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000026_1765270884",
+    "timestamp": "2025-12-09T10:01:24.718271",
+    "filename": "caravaggio_the_calling_of_st_matthew.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "The Calling of St Matthew",
+      "style": "Renaissance",
+      "year": "2010",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Museum",
+      "filename": "caravaggio_the_calling_of_st_matthew.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 15.762677698040367,
+      "stroke_width_mean": 1.0030002396045983,
+      "stroke_curvature_mean": 0.01,
+      "texture_energy": 0.41832275920797,
+      "texture_entropy": 3.529386877812283,
+      "contrast": 40.549264322240404,
+      "homogeneity": 0.5226787613534821,
+      "impasto_level": 0.4776114867475461,
+      "stroke_direction_consistency": 0.3474093003852168,
+      "edge_sharpness": 79.24942878021936,
+      "color_variation": 95.59699669360475,
+      "paint_thickness_variance": 29.870509976405813
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.33670767276523417,
+      "confidence": 0.737919728581938,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.33670767276523417,
+      "confidence": 0.737919728581938,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000004_1765270884",
+    "timestamp": "2025-12-09T10:01:24.670751",
+    "filename": "michelangelo_the_creation_of_adam.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "The Creation of Adam",
+      "style": "Realism",
+      "year": "1969",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "michelangelo_the_creation_of_adam.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 32.57279165998973,
+      "stroke_width_mean": 4.5465719660801724,
+      "stroke_curvature_mean": 0.6368074565752578,
+      "texture_energy": 0.7046793896977298,
+      "texture_entropy": 2.5452755219281347,
+      "contrast": 56.05567496044473,
+      "homogeneity": 0.6865805303962115,
+      "impasto_level": 0.8242876158277669,
+      "stroke_direction_consistency": 0.7524960918356515,
+      "edge_sharpness": 66.34443915033643,
+      "color_variation": 42.34214092847871,
+      "paint_thickness_variance": 13.684290821644039
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.99,
+      "confidence": 0.8827617782261128,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.99,
+      "confidence": 0.8827617782261128,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000042_1765270884",
+    "timestamp": "2025-12-09T10:01:24.742722",
+    "filename": "michelangelo_david.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "David",
+      "style": "Baroque",
+      "year": "1890",
+      "medium": "Mixed Media",
+      "uploaded_by": "Museum",
+      "filename": "michelangelo_david.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 0.01,
+      "stroke_width_mean": 0.01,
+      "stroke_curvature_mean": 0.8573694983412115,
+      "texture_energy": 0.6041719111894088,
+      "texture_entropy": 4.391392093873634,
+      "contrast": 21.38352059361421,
+      "homogeneity": 0.4510658186508971,
+      "impasto_level": 0.01,
+      "stroke_direction_consistency": 0.5716740753972942,
+      "edge_sharpness": 53.700875797184395,
+      "color_variation": 65.21745755645655,
+      "paint_thickness_variance": 26.65491394884374
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.2809539104825564,
+      "confidence": 0.7342059172600369,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.2809539104825564,
+      "confidence": 0.7342059172600369,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000045_1765270884",
+    "timestamp": "2025-12-09T10:01:24.744958",
+    "filename": "michelangelo_piet\u00e0.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "Piet\u00e0",
+      "style": "Impressionism",
+      "year": "1667",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Private Collector",
+      "filename": "michelangelo_piet\u00e0.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 21.15810877866739,
+      "stroke_width_mean": 1.000467043070009,
+      "stroke_curvature_mean": 0.43385135335079167,
+      "texture_energy": 0.46542812461571315,
+      "texture_entropy": 4.609283207761868,
+      "contrast": 19.607781993872003,
+      "homogeneity": 0.8888212324825153,
+      "impasto_level": 0.31730886934582475,
+      "stroke_direction_consistency": 0.6524034980129146,
+      "edge_sharpness": 65.5712381719534,
+      "color_variation": 74.47078592654606,
+      "paint_thickness_variance": 38.00120162146823
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.3790682659430933,
+      "confidence": 0.7991323106475036,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.3790682659430933,
+      "confidence": 0.7991323106475036,
+      "anomalies": [
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000033_1765270884",
+    "timestamp": "2025-12-09T10:01:24.690124",
+    "filename": "caravaggio_judith_beheading_holofernes.jpg",
+    "metadata": {
+      "artist": "Caravaggio",
+      "title": "Judith Beheading Holofernes",
+      "style": "Expressionism",
+      "year": "1704",
+      "medium": "Tempera",
+      "uploaded_by": "Museum",
+      "filename": "caravaggio_judith_beheading_holofernes.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 43.729812048278774,
+      "stroke_width_mean": 5.3056957796292865,
+      "stroke_curvature_mean": 0.7833063707059006,
+      "texture_energy": 0.7313783906247338,
+      "texture_entropy": 3.240901701301503,
+      "contrast": 80.86050001627709,
+      "homogeneity": 0.49762244726592897,
+      "impasto_level": 0.7192558600808522,
+      "stroke_direction_consistency": 0.8138654236931128,
+      "edge_sharpness": 69.688113974137,
+      "color_variation": 48.13407548671129,
+      "paint_thickness_variance": 17.639690211011438
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7557879933868442,
+      "confidence": 0.7516906582649273,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7557879933868442,
+      "confidence": 0.7516906582649273,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000015_1765270884",
+    "timestamp": "2025-12-09T10:01:24.708888",
+    "filename": "monet_the_japanese_bridge.jpg",
+    "metadata": {
+      "artist": "Monet",
+      "title": "The Japanese Bridge",
+      "style": "Renaissance",
+      "year": "1836",
+      "medium": "Tempera",
+      "uploaded_by": "Gallery",
+      "filename": "monet_the_japanese_bridge.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 9.166042046383659,
+      "stroke_width_mean": 1.9700655623570578,
+      "stroke_curvature_mean": 0.20284811663124694,
+      "texture_energy": 0.2047411385152031,
+      "texture_entropy": 3.8350129880199813,
+      "contrast": 26.262709388378312,
+      "homogeneity": 0.8742740715603193,
+      "impasto_level": 0.14198070692015125,
+      "stroke_direction_consistency": 0.6070210667714127,
+      "edge_sharpness": 30.000534009254622,
+      "color_variation": 29.972891290301156,
+      "paint_thickness_variance": 40.57423595997721
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.19192432146818666,
+      "confidence": 0.88493062678641,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.19192432146818666,
+      "confidence": 0.88493062678641,
+      "anomalies": [
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Abnormal edge characteristics"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "fake_000017_1765270884",
+    "timestamp": "2025-12-09T10:01:24.709650",
+    "filename": "rembrandt_the_night_watch.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Night Watch",
+      "style": "Baroque",
+      "year": "1560",
+      "medium": "Tempera",
+      "uploaded_by": "Art Institute",
+      "filename": "rembrandt_the_night_watch.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 24.676428027979046,
+      "stroke_width_mean": 0.7581772189800808,
+      "stroke_curvature_mean": 0.49422472905608095,
+      "texture_energy": 0.16796333966529908,
+      "texture_entropy": 3.983208654818779,
+      "contrast": 32.34191366437888,
+      "homogeneity": 0.01,
+      "impasto_level": 0.4179945772179581,
+      "stroke_direction_consistency": 0.5291877695793832,
+      "edge_sharpness": 47.89308087989947,
+      "color_variation": 78.49151902759526,
+      "paint_thickness_variance": 18.18180500476523
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.036748838631650405,
+      "confidence": 0.8146245104874402,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.036748838631650405,
+      "confidence": 0.8146245104874402,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000026_1765270884",
+    "timestamp": "2025-12-09T10:01:24.687345",
+    "filename": "picasso_the_weeping_woman.jpg",
+    "metadata": {
+      "artist": "Picasso",
+      "title": "The Weeping Woman",
+      "style": "Renaissance",
+      "year": "2012",
+      "medium": "Mixed Media",
+      "uploaded_by": "Art Institute",
+      "filename": "picasso_the_weeping_woman.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 39.60123141975069,
+      "stroke_width_mean": 4.730507770652465,
+      "stroke_curvature_mean": 0.7652327785565086,
+      "texture_energy": 0.7526826431747747,
+      "texture_entropy": 3.3779105130344877,
+      "contrast": 57.133721093281665,
+      "homogeneity": 0.7960566610236404,
+      "impasto_level": 0.43019660699848417,
+      "stroke_direction_consistency": 0.7472055322081184,
+      "edge_sharpness": 71.17829288644188,
+      "color_variation": 41.34043423384183,
+      "paint_thickness_variance": 17.554467773091126
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8884080952226563,
+      "confidence": 0.8248218689588471,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8884080952226563,
+      "confidence": 0.8248218689588471,
+      "anomalies": [
+        "Light paint application"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000006_1765270884",
+    "timestamp": "2025-12-09T10:01:24.672340",
+    "filename": "vermeer_girl_with_a_pearl_earring.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "Girl with a Pearl Earring",
+      "style": "Baroque",
+      "year": "1713",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Art Institute",
+      "filename": "vermeer_girl_with_a_pearl_earring.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 23.193553312319892,
+      "stroke_width_mean": 4.644435880377307,
+      "stroke_curvature_mean": 0.8216132653724605,
+      "texture_energy": 0.7976129200694219,
+      "texture_entropy": 2.2249582497563374,
+      "contrast": 63.58722755354448,
+      "homogeneity": 0.6456408538893452,
+      "impasto_level": 0.7068334325325898,
+      "stroke_direction_consistency": 0.9495781228132081,
+      "edge_sharpness": 56.1168595786449,
+      "color_variation": 47.23761216982183,
+      "paint_thickness_variance": 13.892959107138303
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.7329987520803446,
+      "confidence": 0.7663104082805244,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.7329987520803446,
+      "confidence": 0.7663104082805244,
+      "anomalies": [
+        "Slightly soft edges"
+      ],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "fake_000035_1765270884",
+    "timestamp": "2025-12-09T10:01:24.732914",
+    "filename": "vermeer_view_of_delft.jpg",
+    "metadata": {
+      "artist": "Vermeer",
+      "title": "View of Delft",
+      "style": "Impressionism",
+      "year": "1552",
+      "medium": "Oil on Canvas",
+      "uploaded_by": "Researcher",
+      "filename": "vermeer_view_of_delft.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 14.8716566400097,
+      "stroke_width_mean": 1.0432877363256978,
+      "stroke_curvature_mean": 0.5619583211253744,
+      "texture_energy": 0.437801925385227,
+      "texture_entropy": 4.235824127523442,
+      "contrast": 35.046020393286554,
+      "homogeneity": 0.3261949955258263,
+      "impasto_level": 0.17325207279791058,
+      "stroke_direction_consistency": 0.5505016536495035,
+      "edge_sharpness": 58.62019143970241,
+      "color_variation": 55.72258356563829,
+      "paint_thickness_variance": 11.24886642116115
+    },
+    "prediction": {
+      "is_authentic": false,
+      "authenticity_score": 0.01,
+      "confidence": 0.8874178341714665,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "FAKE",
+      "score": 0.01,
+      "confidence": 0.8874178341714665,
+      "anomalies": [
+        "Inconsistent brushstroke direction",
+        "Unnaturally flat paint surface",
+        "Low texture energy",
+        "Excessive color variation"
+      ],
+      "recommendation": "HIGH RISK - Multiple forgery indicators detected. Professional authentication required."
+    }
+  },
+  {
+    "id": "auth_000036_1765270884",
+    "timestamp": "2025-12-09T10:01:24.691259",
+    "filename": "michelangelo_the_last_judgment.jpg",
+    "metadata": {
+      "artist": "Michelangelo",
+      "title": "The Last Judgment",
+      "style": "Realism",
+      "year": "1670",
+      "medium": "Mixed Media",
+      "uploaded_by": "Private Collector",
+      "filename": "michelangelo_the_last_judgment.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 37.29215289146335,
+      "stroke_width_mean": 4.608042788024924,
+      "stroke_curvature_mean": 0.766505412574331,
+      "texture_energy": 0.6876810490862987,
+      "texture_entropy": 2.4295822142000514,
+      "contrast": 72.91218019210515,
+      "homogeneity": 0.6144804659015286,
+      "impasto_level": 0.7556013839854442,
+      "stroke_direction_consistency": 0.8597663278972094,
+      "edge_sharpness": 64.38210786410058,
+      "color_variation": 42.54332822659755,
+      "paint_thickness_variance": 15.658139894760957
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8290584645608696,
+      "confidence": 0.9003637074687113,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8290584645608696,
+      "confidence": 0.9003637074687113,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  },
+  {
+    "id": "auth_000045_1765270884",
+    "timestamp": "2025-12-09T10:01:24.695729",
+    "filename": "rembrandt_the_night_watch.jpg",
+    "metadata": {
+      "artist": "Rembrandt",
+      "title": "The Night Watch",
+      "style": "Cubism",
+      "year": "1824",
+      "medium": "Acrylic on Canvas",
+      "uploaded_by": "Private Collector",
+      "filename": "rembrandt_the_night_watch.jpg"
+    },
+    "features": {
+      "stroke_length_mean": 51.350170042719625,
+      "stroke_width_mean": 3.4773527103265156,
+      "stroke_curvature_mean": 0.5940901613353244,
+      "texture_energy": 0.743405074560365,
+      "texture_entropy": 2.498402176156674,
+      "contrast": 65.43518212409033,
+      "homogeneity": 0.7055584287209414,
+      "impasto_level": 0.6705024525091186,
+      "stroke_direction_consistency": 0.9425481771767279,
+      "edge_sharpness": 70.78347575369403,
+      "color_variation": 53.86122787930159,
+      "paint_thickness_variance": 7.9308985949397846
+    },
+    "prediction": {
+      "is_authentic": true,
+      "authenticity_score": 0.8557893946927698,
+      "confidence": 0.8864103855843515,
+      "top_features": [
+        "stroke_direction_consistency",
+        "impasto_level",
+        "texture_energy"
+      ]
+    },
+    "analysis": {
+      "verdict": "AUTHENTIC",
+      "score": 0.8557893946927698,
+      "confidence": 0.8864103855843515,
+      "anomalies": [],
+      "recommendation": "HIGH CONFIDENCE - Likely authentic. Minor variations within expected range."
+    }
+  }
+]

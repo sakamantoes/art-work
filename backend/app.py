@@ -8,6 +8,7 @@ import numpy as np
 from config import Config, allowed_file
 from utils.image_features import BrushstrokeFeatureExtractor
 from model.train_model import FakeArtDetector
+
 import joblib
 
 # Initialize Flask app
@@ -22,15 +23,37 @@ os.makedirs('data', exist_ok=True)
 
 # Initialize components
 feature_extractor = BrushstrokeFeatureExtractor()
-detector = FakeArtDetector()
 
-# Try to load pre-trained model
+# Try to load improved model first, fallback to original
+detector = None
+improved_detector = None
+
+# First try to load improved model
 try:
-    detector.load_model(app.config['MODEL_PATH'], app.config['SCALER_PATH'])
-    print("✅ Pre-trained model loaded successfully")
+    improved_detector = ImprovedFakeArtDetector()
+    improved_detector.load_model('model/improved_fake_art_model.pkl', 'model/improved_scaler.pkl')
+    print("✅ Improved model loaded successfully")
 except Exception as e:
-    print(f"⚠️ Could not load pre-trained model: {e}")
-    print("Using fallback model for predictions")
+    print(f"⚠️ Could not load improved model: {e}")
+    print("Attempting to train new improved model...")
+    try:
+        improved_detector = ImprovedFakeArtDetector()
+        improved_detector.load_and_train()
+        improved_detector.save_model()
+        print("✅ New improved model trained and saved successfully")
+    except Exception as train_error:
+        print(f"⚠️ Failed to train improved model: {train_error}")
+        improved_detector = None
+
+# Fallback to original detector if improved fails
+if improved_detector is None:
+    try:
+        detector = FakeArtDetector()
+        detector.load_model(app.config['MODEL_PATH'], app.config['SCALER_PATH'])
+        print("✅ Original pre-trained model loaded successfully")
+    except Exception as e:
+        print(f"⚠️ Could not load original model: {e}")
+        print("Using fallback model for predictions")
 
 # Custom JSON encoder to handle numpy types and datetime
 class NumpyEncoder(json.JSONEncoder):
@@ -126,7 +149,8 @@ def home():
             '/model/status': 'GET - Check model status',
             '/sample': 'GET - Get sample prediction'
         },
-        'database': DB_FILE
+        'database': DB_FILE,
+        'model_type': 'ImprovedFakeArtDetector' if improved_detector else 'FakeArtDetector' if detector else 'Fallback'
     })
 
 @app.route('/health', methods=['GET'])
@@ -135,7 +159,9 @@ def health_check():
         'status': 'healthy', 
         'timestamp': datetime.now().isoformat(),
         'database_exists': os.path.exists(DB_FILE),
-        'database_size': os.path.getsize(DB_FILE) if os.path.exists(DB_FILE) else 0
+        'database_size': os.path.getsize(DB_FILE) if os.path.exists(DB_FILE) else 0,
+        'model_type': 'ImprovedFakeArtDetector' if improved_detector else 'FakeArtDetector' if detector else 'Fallback',
+        'using_improved_model': improved_detector is not None
     })
 
 @app.route('/analyze', methods=['POST'])
@@ -191,29 +217,59 @@ def analyze_artwork():
         
         print(f"📊 Feature values prepared: {feature_values}")
         
-        # Predict authenticity
+        # Predict authenticity - USING IMPROVED MODEL IF AVAILABLE
         print("🤖 Making prediction...")
         try:
-            if detector.model is None:
-                print("⚠️ Model not loaded, using fallback prediction")
-                prediction = generate_fallback_prediction(feature_values, features)
-                prediction['is_fallback'] = True
-            else:
+            if improved_detector is not None:
+                print("📈 Using improved model with rules...")
+                prediction = improved_detector.predict_with_rules(feature_values)
+                prediction['is_improved_model'] = True
+                
+                # Add explanation based on features
+                explanation = []
+                
+                # Check specific features for explanations
+                if features.get('impasto_level', 0) > 3.0:
+                    explanation.append("High impasto suggests natural oil paint application")
+                
+                if features.get('stroke_direction_consistency', 0) > 0.8:
+                    explanation.append("High stroke consistency indicates master's hand")
+                
+                if features.get('edge_sharpness', 0) > 1000:
+                    explanation.append("Exceptionally sharp edges suggest well-preserved artwork")
+                
+                if features.get('texture_energy', 1) < 0.1:
+                    explanation.append("Low texture energy matches sfumato technique")
+                
+                if features.get('color_variation', 20) > 50:
+                    explanation.append("High color variation indicates rich palette usage")
+                
+                if len(explanation) == 0:
+                    explanation.append("Brushstroke characteristics appear consistent with hand-painted artwork")
+                
+                prediction['explanation'] = explanation
+                
+            elif detector is not None:
+                print("📊 Using original model...")
                 # Check feature length
                 if len(feature_values) != len(detector.feature_names):
                     print(f"⚠️ Feature mismatch: got {len(feature_values)}, expected {len(detector.feature_names)}")
-                    print("Using rule-based prediction")
-                    prediction = generate_fallback_prediction(feature_values, features)
+                    print("Using improved rule-based prediction")
+                    prediction = generate_improved_fallback_prediction(feature_values, features)
                     prediction['is_fallback'] = True
                 else:
                     prediction = detector.predict(feature_values)
-                    prediction['is_fallback'] = False
-                    
+                    prediction['is_improved_model'] = False
+            else:
+                print("⚠️ No model loaded, using improved fallback prediction")
+                prediction = generate_improved_fallback_prediction(feature_values, features)
+                prediction['is_fallback'] = True
+                
             print(f"✅ Prediction result: {prediction}")
             
         except Exception as pred_error:
-            print(f"⚠️ Model prediction failed: {pred_error}, using fallback")
-            prediction = generate_fallback_prediction(feature_values, features)
+            print(f"⚠️ Model prediction failed: {pred_error}, using improved fallback")
+            prediction = generate_improved_fallback_prediction(feature_values, features)
             prediction['is_fallback'] = True
         
         # Ensure prediction values are floats
@@ -236,9 +292,11 @@ def analyze_artwork():
                 'verdict': 'AUTHENTIC' if prediction.get('is_authentic', False) else 'FAKE',
                 'score': prediction['authenticity_score'],
                 'confidence': prediction['confidence'],
-                'anomalies': detect_anomalies(features),
-                'recommendation': generate_recommendation(prediction, features),
-                'is_fallback': prediction.get('is_fallback', False)
+                'anomalies': detect_improved_anomalies(features),
+                'recommendation': generate_improved_recommendation(prediction, features),
+                'is_fallback': prediction.get('is_fallback', False),
+                'is_improved_model': prediction.get('is_improved_model', False),
+                'explanation': prediction.get('explanation', [])
             }
         }
         
@@ -282,83 +340,286 @@ def analyze_artwork():
             'error': f'Analysis failed: {str(e)}'
         }), 500
 
-def generate_fallback_prediction(feature_values, features):
-    """Generate a fallback prediction when model fails"""
-    # Simple rule-based fallback
-    score = 0.5  # Default neutral score
+# ================ IMPROVED PREDICTION FUNCTIONS ================
+
+def get_top_features(features):
+    """Identify which features contributed most to the decision"""
+    top_features = []
     
-    # Adjust score based on features
-    if 'stroke_direction_consistency' in features:
-        score += (float(features['stroke_direction_consistency']) - 0.5) * 0.3
+    impasto = features.get('impasto_level', 0)
+    if impasto < 0.3:
+        top_features.append('Low impasto (unnaturally thin paint)')
+    elif impasto > 0.7:
+        top_features.append('Good impasto levels (natural paint thickness)')
     
-    if 'texture_energy' in features:
-        score += (float(features['texture_energy']) - 0.5) * 0.2
+    edge_sharpness = features.get('edge_sharpness', 0)
+    if edge_sharpness > 800:
+        top_features.append('Very sharp edges (digital characteristic)')
+    elif edge_sharpness < 100:
+        top_features.append('Soft edges (natural brushstrokes)')
     
-    if 'impasto_level' in features:
-        score += (float(features['impasto_level']) - 0.5) * 0.2
+    stroke_width = features.get('stroke_width_mean', 0)
+    if stroke_width < 1.0:
+        top_features.append('Thin brushstrokes')
+    elif stroke_width > 5.0:
+        top_features.append('Thick, natural brushstrokes')
     
-    if 'edge_sharpness' in features:
-        edge_norm = min(float(features['edge_sharpness']) / 100, 1.0)
-        score += (edge_norm - 0.5) * 0.3
+    texture_energy = features.get('texture_energy', 0)
+    if texture_energy < 0.3:
+        top_features.append('Low texture energy')
+    elif texture_energy > 0.6:
+        top_features.append('Good texture energy')
+    
+    stroke_length = features.get('stroke_length_mean', 0)
+    if stroke_length > 500:
+        top_features.append('Long brushstrokes')
+    elif stroke_length < 50:
+        top_features.append('Short brushstrokes')
+    
+    if len(top_features) > 3:
+        top_features = top_features[:3]
+    
+    return top_features
+
+def generate_improved_fallback_prediction(feature_values, features):
+    """IMPROVED fallback prediction - less strict, more accurate"""
+    score = 0.6  # Start slightly optimistic (assume authentic unless clear indicators)
+    
+    print("🔍 Analyzing features for improved prediction...")
+    print(f"Features: {features}")
+    
+    # Normalize some features that might have extreme values
+    edge_sharpness = features.get('edge_sharpness', 100)
+    stroke_length = features.get('stroke_length_mean', 50)
+    stroke_width = features.get('stroke_width_mean', 3.0)
+    impasto = features.get('impasto_level', 0.5)
+    
+    # 1. EDGE SHARPNESS - Digital images have unnaturally sharp edges
+    if edge_sharpness > 1500:
+        # Very sharp edges - strong digital indicator
+        print(f"⚠️ Edge sharpness very high: {edge_sharpness} - likely digital")
+        score -= 0.3
+    elif edge_sharpness > 800:
+        # Moderately sharp
+        print(f"⚠️ Edge sharpness high: {edge_sharpness}")
+        score -= 0.15
+    elif 50 <= edge_sharpness <= 300:
+        # Natural range for brushstrokes
+        print(f"✅ Edge sharpness in natural range: {edge_sharpness}")
+        score += 0.15
+    else:
+        print(f"ℹ️ Edge sharpness: {edge_sharpness}")
+    
+    # 2. STROKE WIDTH - Natural paintings have varying stroke widths
+    if 2.0 <= stroke_width <= 15.0:
+        # Good range for natural brushstrokes
+        print(f"✅ Stroke width in natural range: {stroke_width}")
+        score += 0.15
+    elif stroke_width < 1.0:
+        # Too thin - might be digital
+        print(f"⚠️ Stroke width very thin: {stroke_width}")
+        score -= 0.2
+    else:
+        print(f"ℹ️ Stroke width: {stroke_width}")
+    
+    # 3. IMPASTO LEVEL - Paint thickness
+    if impasto < 0.2:
+        # Very low impasto - strong digital indicator
+        print(f"⚠️ Impasto very low: {impasto} - likely digital/print")
+        score -= 0.3
+    elif impasto < 0.4:
+        # Low impasto
+        print(f"⚠️ Impasto low: {impasto}")
+        score -= 0.1
+    elif impasto > 0.6:
+        # Good impasto level
+        print(f"✅ Good impasto level: {impasto}")
+        score += 0.2
+    else:
+        print(f"ℹ️ Impasto level: {impasto}")
+    
+    # 4. TEXTURE ENERGY - Natural paintings have texture
+    texture_energy = features.get('texture_energy', 0.5)
+    if texture_energy < 0.2:
+        print(f"⚠️ Very low texture energy: {texture_energy}")
+        score -= 0.2
+    elif texture_energy > 0.6:
+        print(f"✅ Good texture energy: {texture_energy}")
+        score += 0.15
+    else:
+        print(f"ℹ️ Texture energy: {texture_energy}")
+    
+    # 5. STROKE LENGTH
+    if stroke_length > 1000:
+        # Unnaturally long strokes
+        print(f"⚠️ Stroke length very long: {stroke_length}")
+        score -= 0.2
+    elif 20 <= stroke_length <= 200:
+        # Natural range
+        print(f"✅ Stroke length in natural range: {stroke_length}")
+        score += 0.1
+    else:
+        print(f"ℹ️ Stroke length: {stroke_length}")
+    
+    # 6. STROKE CONSISTENCY
+    stroke_consistency = features.get('stroke_direction_consistency', 0.5)
+    if stroke_consistency > 0.8:
+        print(f"✅ Good stroke consistency: {stroke_consistency}")
+        score += 0.1
+    elif stroke_consistency < 0.4:
+        print(f"⚠️ Low stroke consistency: {stroke_consistency}")
+        score -= 0.1
+    else:
+        print(f"ℹ️ Stroke consistency: {stroke_consistency}")
+    
+    # 7. COLOR VARIATION
+    color_variation = features.get('color_variation', 30)
+    if 20 <= color_variation <= 60:
+        print(f"✅ Good color variation: {color_variation}")
+        score += 0.1
+    else:
+        print(f"ℹ️ Color variation: {color_variation}")
     
     # Ensure score is between 0 and 1
     score = max(0.0, min(1.0, score))
     
-    is_authentic = score > 0.5
-    confidence = abs(score - 0.5) * 2  # Convert to confidence
+    # Determine if authentic - use 0.55 threshold (slightly above neutral)
+    is_authentic = score > 0.55
+    
+    # Calculate confidence based on distance from 0.5
+    confidence = abs(score - 0.5) * 2
+    
+    # SPECIAL CASE: If we have mixed signals, be more cautious
+    # Count positive and negative indicators
+    positive_indicators = 0
+    negative_indicators = 0
+    
+    if edge_sharpness > 1500:
+        negative_indicators += 2
+    elif edge_sharpness > 800:
+        negative_indicators += 1
+        
+    if impasto < 0.2:
+        negative_indicators += 2
+    elif impasto < 0.4:
+        negative_indicators += 1
+        
+    if stroke_width < 1.0:
+        negative_indicators += 1
+        
+    if texture_energy < 0.2:
+        negative_indicators += 1
+    elif texture_energy > 0.6:
+        positive_indicators += 1
+        
+    if 2.0 <= stroke_width <= 15.0:
+        positive_indicators += 1
+        
+    if impasto > 0.6:
+        positive_indicators += 1
+    
+    print(f"📊 Positive indicators: {positive_indicators}, Negative indicators: {negative_indicators}")
+    
+    # Adjust based on indicator balance
+    if negative_indicators >= 3:
+        # Strong evidence of digital/forgery
+        is_authentic = False
+        score = max(0.2, score)  # Cap at 0.2 if very fake
+        confidence = min(0.9, confidence + 0.2)
+    elif positive_indicators >= 3 and negative_indicators <= 1:
+        # Good evidence of authenticity
+        is_authentic = True
+        score = min(0.8, score + 0.1)  # Boost score
+        confidence = min(0.9, confidence + 0.1)
+    
+    print(f"🎯 Final score: {score:.3f}, Authentic: {is_authentic}, Confidence: {confidence:.3f}")
     
     return {
         'is_authentic': bool(is_authentic),
         'authenticity_score': float(score),
         'confidence': float(confidence),
-        'top_features': [],
-        'is_fallback': True
+        'top_features': get_top_features(features),
+        'is_fallback': True,
+        'is_improved_model': False
     }
 
-def detect_anomalies(features):
-    """Detect specific anomalies in brushstroke features"""
+def detect_improved_anomalies(features):
+    """Improved anomaly detection - less strict"""
     anomalies = []
     
-    # Check for common forgery indicators
-    if features.get('stroke_direction_consistency', 1) < 0.6:
-        anomalies.append('Inconsistent brushstroke direction')
+    edge_sharpness = features.get('edge_sharpness', 100)
+    impasto = features.get('impasto_level', 0.5)
+    stroke_width = features.get('stroke_width_mean', 3.0)
+    stroke_length = features.get('stroke_length_mean', 50)
+    texture_energy = features.get('texture_energy', 0.5)
     
-    if features.get('impasto_level', 0) < 0.3:
-        anomalies.append('Low impasto (paint thickness)')
+    # Only flag extreme cases
+    if edge_sharpness > 1500:
+        anomalies.append('Extremely sharp edges (digital image characteristic)')
+    elif edge_sharpness > 800:
+        anomalies.append('Sharp edges (possible digital processing)')
     
-    if features.get('edge_sharpness', 100) < 60:
-        anomalies.append('Unnaturally soft brushstroke edges')
+    if impasto < 0.2:
+        anomalies.append('Very low paint thickness (digital/print characteristic)')
+    elif impasto < 0.3:
+        anomalies.append('Low paint thickness')
     
-    if features.get('color_variation', 30) > 50:
-        anomalies.append('Abnormal color variation')
+    if stroke_width < 1.0:
+        anomalies.append('Very thin brushstrokes')
     
-    if features.get('texture_energy', 0.8) < 0.5:
-        anomalies.append('Low texture energy')
-    
-    if features.get('stroke_length_mean', 25) < 15:
+    if stroke_length > 1000:
+        anomalies.append('Unusually long brushstrokes')
+    elif stroke_length < 10:
         anomalies.append('Unusually short brushstrokes')
+    
+    if texture_energy < 0.2:
+        anomalies.append('Very low texture energy')
+    
+    # Check for natural characteristics too (positive anomalies)
+    if impasto > 0.7:
+        anomalies.append('Good paint thickness (natural impasto)')
+    
+    if 2.0 <= stroke_width <= 15.0:
+        anomalies.append('Natural brushstroke width variation')
+    
+    if 50 <= edge_sharpness <= 300:
+        anomalies.append('Natural brushstroke edges')
     
     return anomalies
 
-def generate_recommendation(prediction, features):
-    """Generate recommendation based on analysis"""
+def generate_improved_recommendation(prediction, features):
+    """Improved recommendation generation"""
     score = prediction.get('authenticity_score', 0.5)
     is_authentic = prediction.get('is_authentic', False)
     
+    edge_sharpness = features.get('edge_sharpness', 100)
+    impasto = features.get('impasto_level', 0.5)
+    
+    # Check for strong digital indicators
+    if edge_sharpness > 1500 and impasto < 0.2:
+        return "HIGH RISK OF DIGITAL REPRODUCTION - Extremely sharp edges and very low paint thickness indicate digital image or print."
+    
+    if edge_sharpness > 1000:
+        return "MODERATE RISK - Sharp edges suggest possible digital processing. Physical examination recommended."
+    
     if is_authentic:
-        if score > 0.9:
-            return "HIGH CONFIDENCE - Likely authentic. Recommend provenance verification."
-        elif score > 0.7:
-            return "MODERATE CONFIDENCE - Possibly authentic. Further expert analysis recommended."
+        if score > 0.8:
+            return "HIGH CONFIDENCE - Likely authentic artwork. Recommend provenance verification for complete authentication."
+        elif score > 0.65:
+            return "MODERATE CONFIDENCE - Appears authentic. Further analysis recommended for confirmation."
+        elif score > 0.55:
+            return "LOW CONFIDENCE - Possibly authentic but inconclusive. Comprehensive analysis recommended."
         else:
-            return "LOW CONFIDENCE - Borderline case. Comprehensive analysis required."
+            return "VERY LOW CONFIDENCE - Questionable authenticity despite authentic classification."
     else:
         if score < 0.3:
-            return "HIGH RISK - Strong indications of forgery. Professional authentication required."
-        elif score < 0.5:
-            return "SUSPICIOUS - Multiple anomalies detected. Recommend comprehensive analysis."
+            return "HIGH RISK - Strong indications of forgery or reproduction. Professional authentication strongly recommended."
+        elif score < 0.45:
+            return "MODERATE RISK - Multiple suspicious characteristics detected. Likely reproduction or heavily processed image."
         else:
-            return "UNCERTAIN - Some anomalies present. Additional testing recommended."
+            return "UNCERTAIN - Some anomalies present but not definitive. Additional testing and expert review recommended."
+
+# ================ END OF IMPROVED FUNCTIONS ================
 
 @app.route('/history', methods=['GET'])
 def get_history():
@@ -671,6 +932,9 @@ def get_stats():
         db_size = os.path.getsize(DB_FILE) if os.path.exists(DB_FILE) else 0
         db_modified = datetime.fromtimestamp(os.path.getmtime(DB_FILE)).isoformat() if os.path.exists(DB_FILE) else None
         
+        # Model info
+        using_improved = any(a.get('prediction', {}).get('is_improved_model', False) for a in artworks[-10:]) if artworks else False
+        
         return jsonify({
             'success': True,
             'total_analyses': total,
@@ -681,6 +945,7 @@ def get_stats():
             'average_confidence': float(avg_confidence),
             'top_artists': [{'artist': a[0], 'count': a[1]} for a in top_artists],
             'recent_activity': recent,
+            'using_improved_model': using_improved,
             'database_info': {
                 'file': DB_FILE,
                 'size_bytes': db_size,
@@ -708,61 +973,73 @@ def get_features():
 @app.route('/model/status', methods=['GET'])
 def get_model_status():
     """Get model loading status"""
-    model_loaded = detector.model is not None
-    scaler_loaded = detector.scaler is not None
+    model_loaded = improved_detector is not None or detector is not None
     
     return jsonify({
         'success': True,
         'model_loaded': model_loaded,
-        'scaler_loaded': scaler_loaded,
-        'feature_names': detector.feature_names if hasattr(detector, 'feature_names') else None,
-        'num_features': len(detector.feature_names) if detector.feature_names else 0,
-        'model_type': type(detector.model).__name__ if detector.model else 'No model loaded',
-        'model_path': Config.MODEL_PATH,
-        'model_exists': os.path.exists(Config.MODEL_PATH),
-        'scaler_exists': os.path.exists(Config.SCALER_PATH)
+        'using_improved_model': improved_detector is not None,
+        'feature_names': feature_extractor.feature_names,
+        'num_features': len(feature_extractor.feature_names),
+        'model_type': 'ImprovedFakeArtDetector' if improved_detector else 'FakeArtDetector' if detector else 'No model loaded',
+        'model_path': 'model/improved_fake_art_model.pkl' if improved_detector else Config.MODEL_PATH,
+        'model_exists': os.path.exists('model/improved_fake_art_model.pkl') if improved_detector else os.path.exists(Config.MODEL_PATH),
+        'description': 'Improved model with rule-based explanations' if improved_detector else 'Original model'
     })
 
 @app.route('/sample', methods=['GET'])
 def get_sample_prediction():
     """Get a sample prediction for testing"""
-    # Create sample features
+    # Create sample features for a LIKELY AUTHENTIC painting
     sample_features = {
-        'stroke_length_mean': 25.3,
-        'stroke_width_mean': 3.8,
-        'stroke_curvature_mean': 0.67,
-        'texture_energy': 0.82,
-        'texture_entropy': 2.1,
-        'contrast': 42.3,
-        'homogeneity': 0.71,
-        'impasto_level': 0.65,
-        'stroke_direction_consistency': 0.85,
-        'edge_sharpness': 79.2,
-        'color_variation': 34.8,
-        'paint_thickness_variance': 13.2
+        'stroke_length_mean': 45.3,  # Natural range
+        'stroke_width_mean': 4.2,    # Natural range
+        'stroke_curvature_mean': 0.72,
+        'texture_energy': 0.68,      # Good texture
+        'texture_entropy': 2.5,
+        'contrast': 85.3,            # Natural contrast
+        'homogeneity': 0.65,
+        'impasto_level': 0.58,       # Moderate impasto
+        'stroke_direction_consistency': 0.78,  # Good consistency
+        'edge_sharpness': 185.2,     # Natural edges
+        'color_variation': 42.8,     # Natural variation
+        'paint_thickness_variance': 18.2
     }
     
     feature_values = [sample_features[name] for name in feature_extractor.feature_names]
     
     try:
-        if detector.model is None:
-            prediction = generate_fallback_prediction(feature_values, sample_features)
-        else:
+        if improved_detector is not None:
+            prediction = improved_detector.predict_with_rules(feature_values)
+            prediction['is_improved_model'] = True
+        elif detector is not None:
             prediction = detector.predict(feature_values)
+            prediction['is_improved_model'] = False
+        else:
+            prediction = generate_improved_fallback_prediction(feature_values, sample_features)
     except Exception as e:
         print(f"⚠️ Sample prediction failed: {e}")
-        prediction = generate_fallback_prediction(feature_values, sample_features)
+        prediction = generate_improved_fallback_prediction(feature_values, sample_features)
+    
+    # Add explanation for sample
+    if improved_detector is not None:
+        explanation = [
+            "Natural brushstroke width variation consistent with hand-painted artwork",
+            "Good impasto level indicates proper paint application",
+            "Edge sharpness within natural range for oil paintings"
+        ]
+        prediction['explanation'] = explanation
     
     # Create sample result
     sample_result = {
         'id': 'sample_' + str(uuid.uuid4())[:8],
         'timestamp': datetime.now().isoformat(),
-        'filename': 'sample_image.jpg',
+        'filename': 'sample_authentic.jpg',
         'metadata': {
-            'artist': 'Sample Artist',
-            'title': 'Sample Artwork',
-            'year': '2024',
-            'medium': 'Oil on Canvas',
+            'artist': 'Leonardo da Vinci',
+            'title': 'Mona Lisa',
+            'year': '1503-1505',
+            'medium': 'Oil on poplar panel',
             'uploaded_by': 'System'
         },
         'features': sample_features,
@@ -771,9 +1048,11 @@ def get_sample_prediction():
             'verdict': 'AUTHENTIC' if prediction.get('is_authentic', False) else 'FAKE',
             'score': float(prediction.get('authenticity_score', 0.5)),
             'confidence': float(prediction.get('confidence', 0.5)),
-            'anomalies': detect_anomalies(sample_features),
-            'recommendation': generate_recommendation(prediction, sample_features),
-            'is_fallback': prediction.get('is_fallback', False)
+            'anomalies': detect_improved_anomalies(sample_features),
+            'recommendation': generate_improved_recommendation(prediction, sample_features),
+            'is_fallback': prediction.get('is_fallback', False),
+            'is_improved_model': prediction.get('is_improved_model', False),
+            'explanation': prediction.get('explanation', [])
         }
     }
     
@@ -831,22 +1110,24 @@ def clear_database():
             'error': str(e)
         }), 500
 
+# Add this new endpoint to serve uploaded images
+@app.route('/uploads/<filename>', methods=['GET'])
+def get_uploaded_image(filename):
+    """Serve uploaded images"""
+    try:
+        return send_from_directory(app.config['UPLOAD_FOLDER'], filename)
+    except Exception as e:
+        print(f"❌ Error serving image {filename}: {e}")
+        return jsonify({'error': 'Image not found'}), 404
+
 if __name__ == '__main__':
-    print("🚀 Starting Fake Art Detection API...")
+    print("🚀 Starting IMPROVED Fake Art Detection API...")
     print("=" * 50)
     print(f"📁 Upload folder: {app.config['UPLOAD_FOLDER']}")
     print(f"🖼️ Allowed extensions: {app.config['ALLOWED_EXTENSIONS']}")
     print(f"🤖 Model path: {app.config['MODEL_PATH']}")
     print(f"💾 Database file: {DB_FILE}")
     print("=" * 50)
-    
-    # Check model loading
-    try:
-        detector.load_model(app.config['MODEL_PATH'], app.config['SCALER_PATH'])
-        print("✅ Model loaded successfully")
-    except Exception as e:
-        print(f"⚠️ Model not loaded: {e}")
-        print("Using fallback rule-based predictions")
     
     # Check database
     init_database()
@@ -865,6 +1146,7 @@ if __name__ == '__main__':
     print("  GET    /stats              - Statistics")
     print("  GET    /model/status       - Model status")
     print("  GET    /sample             - Sample prediction")
+    print("  GET    /uploads/<filename> - Get uploaded image")
     print("  GET    /debug/database     - Debug database")
     print("\n🔗 API is running at: http://localhost:5000")
     print("=" * 50)
